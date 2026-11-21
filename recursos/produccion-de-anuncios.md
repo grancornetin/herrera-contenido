@@ -62,6 +62,8 @@ Pruebas de acento: etiqueta chilena P1avJkE3FpASahFC1KM5 (**elegida**), fonétic
 ## 5. Meta Ads (vía Windsor, cuenta publicitaria «Nicolás Herrera» 972714354585643)
 Todo **en pausa**. Detalle en `contenido/anuncios-meta.md`. IDs: campaña `120248484295110146` · conjunto `120248484297960146` (mujeres 24–55, Maule, $49.000 del 14-nov al 13-dic, destino WhatsApp) · anuncio `120248485975740146` con el **video antiguo sin voz** (id de video Meta `1725820612434100`). **Hay que reemplazarlo por los anuncios nuevos** (con `create_ad_video` + `create_ad`, o `update_ad_creative`). El video debe estar en una URL pública: subirlo a `herrera-piezas/semana-02/` **solo cuando el dueño lo apruebe**. Meta rechaza menos de ~$1.670 diarios por conjunto.
 
+**Actualización 21-nov:** el anuncio activo es G7 (campaña `120248606981650146`) con destino la landing del Pack Estrella; detalle en `contenido/anuncios-meta.md` y `log.md`. Para crear en Meta con Windsor: `create_campaign`, `duplicate_adset` (copia un conjunto que ya funcionó), `create_ad_video` (URL pública de `herrera-piezas`) y `create_ad`; activar exige confirmación (token) por cada paso.
+
 ## 6. Qué sigue (en orden)
 1. El dueño elige **G12: toma A o B**.
 2. Montar G7, G10, G11 y G12 (voz + música + clips + textos). Hay un ejemplo completo en `herramientas/anuncios/ejemplo_tanda_anuncios.py` (versiones anteriores de los guiones).

@@ -6,6 +6,15 @@ actualizado: 2026-11-13
 
 Marcar con fecha cuando se resuelvan y pasar la respuesta a la página que toca.
 
+## Pendientes al cierre del 21-nov (primero estos)
+- **Anuncio G7 activo en Meta** (campaña `120248606981650146`, tope $50.000). Revisar a los 3–4 días: clics, costo por clic, mensajes y agendamientos. El dueño revisa en el Administrador de anuncios la fecha de inicio del conjunto y que las mejoras automáticas (Advantage+) estén apagadas.
+- **Pixel:** confirmar en el Administrador de eventos que llegan `Contact` y `WA_Toque` con `landing = landing-pack-estrella`; el dueño puede crear la conversión personalizada sobre `Contact` (regla: la dirección contiene `herrera-landing-pack-estrella`). Yo no puedo crearla.
+- **Vercel:** la dirección principal sigue la rama `main`, no `landing-pack-estrella`: tras cada cambio hay que reasignar el alias o cambiar la rama de producción en Vercel.
+- **Variantes de G7** (otros clips y guion levemente distinto): el dueño tiene ideas de video; una variable por prueba.
+- **Verificar el orden de los reels de prueba** (se asumió por hora de publicación): abrir `instagram.com/reel/Dfsmh_VBnx4/` y confirmar que es el G7.
+- **Línea «internet o señal»** en «Cómo reservar» de la landing: se dejó (habla del lugar); el dueño decide si se saca.
+- Las herramientas de lectura de Meta (Adspirer) se agotan hasta el 28-nov; Windsor sigue sirviendo para crear y activar.
+
 ## Pendientes al cierre del 13-nov, tarde (primero estos)
 - **PRUEBA DE ANUNCIOS COMO REELS DE PRUEBA (Trial Reels) [CONFIRMADO, 13-nov]:** los 4 anuncios (G12 B, G10, G11, G7 completo de 20,8 s, sin recortar por decisión del dueño) se programaron en Metricool como **reels de prueba** el vie 13-nov a las 18:15 / 18:20 / 18:25 / 18:30, publicación automática, **sin compartir nunca al perfil** (`shareTrialAutomatically: false`), con precio (el dueño acepta la excepción porque no aparecen en el feed) y **sin marca de IA** (decisión del dueño). Mismo caption en los 4. **Revisar números el mar 17 o mié 18** (tarea programada para el mar 17-nov a las 10:12 en esta sesión, id `trig_018MYpu7GucJRaGQ2k1uXDgf`; alcance, tiempo de visualización, compartidos, guardados) con Metricool/Windsor; el ganador va a Meta en pausa.
 - **Reel de empresas:** programado vie 13-nov 21:00 (automático). Revisar al día siguiente que se haya publicado y cómo rinde.

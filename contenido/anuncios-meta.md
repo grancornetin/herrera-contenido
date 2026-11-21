@@ -40,6 +40,15 @@ Meta Ads Manager, WhatsApp Business (y catálogo), Metricool (gratis), Windsor.a
 
 Relacionado: [[audiencias-y-angulos]] · [[plantillas-de-piezas]] · [[reglas-de-oro]]
 
+## Anuncio activo: G7 → landing del Pack Estrella (21-nov) [CONFIRMADO, activado por el dueño]
+- **Decisión:** el destino pasa de WhatsApp directo a **landing** (octubre: WhatsApp directo 11 conversaciones y 0 agendamientos; landing de la Fotocabina 8 mensajes y 2 agendamientos con $31.052). Es una pista, no una prueba (muestras chicas).
+- **Landing:** https://herrera-landing-pack-estrella.vercel.app (repo Cotizador, rama `landing-pack-estrella`). Detalle y eventos del pixel en `log.md` del 21-nov.
+- **Campaña:** `120248606981650146` (Tráfico) · conjunto `120248606984110146` (mujeres 20–55 Maule, $3.000/día, visitas a la landing) · anuncio `120248606987660146` (G7 completo). Tope de gasto $50.000 (~16 días).
+- **Texto aprobado:** título «Pack Estrella desde 1 hora»; texto «Tres experiencias para que tu evento se recuerde: Fotocabina, Plataforma 360 y Selfie Mirror, juntas en el Pack Estrella. Desde $240.000 por 1 hora, más traslado. Elige tus horas y cotiza tu fecha. Consultar no tiene costo.»; botón Más información; enlace con `?utm_source=meta`.
+- **Receta de la campaña que funcionó (Fotocabina, oct):** Tráfico · mujeres 20–55 Maule · $3.000/día · optimización «visitas a la página de destino» · Advantage+ audiencia apagado · FB e IG feed/historias/reels · mejoras automáticas apagadas · botón Más información. Resultado: 1.421 clics, CTR 2,8 %, $22 por clic, 25.246 personas.
+- **Cómo medir:** clics y costo por clic en Meta; en Administrador de eventos, `Contact` con `landing = landing-pack-estrella`; mensajes y agendamientos los cuenta el dueño. Meta no mide la conversación que nace dentro de la landing.
+- **Variantes (siguiente):** versiones de G7 con otros clips y guion levemente distinto, mismo enfoque; una variable por prueba.
+
 ## Prueba de 5 enfoques para el anuncio Pack Estrella (12-nov) [en curso]
 El dueño pidió que el anuncio lleve **texto en pantalla, música y voz en off** (no video mudo) y probar al menos 5 enfoques antes de elegir. Voz: **Pía** (ElevenLabs, voice_id 7lM6ne5oGCjAMr4g5EQc, modelo eleven_v4). Música: disco-funk estilo fines de los 70 generada en ElevenLabs (sin copiar canciones existentes). Clips: solo reales. Texto blanco Montserrat con sombra suave, **en la mitad inferior** (termina en y≈1380 de 1920, sobre la zona que tapa Instagram), sin cuadros [preferencia del dueño, 12-nov].
 | # | Enfoque | Gancho (voz) | Texto inicial | Estado |
