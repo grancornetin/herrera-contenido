@@ -12,7 +12,7 @@ fuentes: [02_CATALOGO/02, actualización web 21-oct, fichas públicas, CONTEXTO_
 Entra a la zona delimitada, se mueve libre y la cámara aérea lo registra con luces de neón, humo y burbujas. Máximo **12 personas** [CONFIRMADO]: no decir «caben todos».
 
 ## Incluye
-Estructura aérea con cámara desde arriba · kit neón e iluminación (tubos LED propios del set) · separadores · videos personalizados · humo y burbujas (según el recinto) · entrega digital por QR/AirDrop/WhatsApp.
+Estructura aérea con cámara desde arriba · kit neón e iluminación (tubos LED propios del set) · separadores · videos personalizados · humo y burbujas (según el recinto) · entrega digital por QR/AirDrop/WhatsApp. Al final del evento también se entrega la carpeta con todos los videos [CONFIRMADO, 5-dic, dueño].
 
 ## Implementos y cómo se trabaja [INTERNO]
 Estructura aérea, cámara, kit neón, tubos LED (set reservado para Aero360), iluminación, separadores, humo, burbujas. Montaje ≈ 25–35 min (no prometer). Equipo de inversión alta: validar el recinto antes de confirmar.

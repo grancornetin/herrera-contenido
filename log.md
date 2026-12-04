@@ -103,3 +103,9 @@ Fuente: el dueño, en el chat (3 y 4 de diciembre); capturas de estadísticas de
 - **Imágenes de valores** (7, 1080×1350, `piezas/semana-03/borradores/valores/`): Aero360, Plataforma 360, Fotocabina, Punto Foto, Eco de Amor (1 h, 2 h, 3 h, hora adicional), Selfie Mirror y Ceremonia (por evento). Generador: `herramientas/anuncios/imagenes_valores.py`. Precios desde `precios/tarifario-vigente.md`.
 - **Dato nuevo [CONFIRMADO]:** Plataforma 360 entrega cada video al instante y, al final, la carpeta con todos los videos (anotado en `servicios/plataforma-360.md`).
 - **Créditos ElevenLabs usados:** ≈ 4.200 en las voces de los explicativos (más ≈ 700 del Pack Estrella).
+
+## [2026-12-05] cambio | Videos explicativos para WhatsApp: los 8 aprobados
+- Los 8 guiones y videos fueron aprobados por el dueño (tuteo, sin cierre, gancho emocional + lo principal que incluye). Guiones y reglas en `piezas/semana-03/borradores/explicativos/guiones-aprobados.md`; videos livianos en `.../explicativos/whatsapp/` y zip `explicativos-whatsapp-8-videos.zip`.
+- **Dato nuevo [CONFIRMADO]:** la Aero360 también entrega la carpeta final con todos los videos (anotado en `servicios/aero360.md`).
+- Se resolvieron los pendientes 22 (fotos y video de las puertas de roble) y 24 (guiones aprobados) de `preguntas-abiertas.md`.
+- Créditos ElevenLabs de esta ronda: ≈ 2.900 (voces rehechas con los guiones finales).

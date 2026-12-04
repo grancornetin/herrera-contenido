@@ -67,7 +67,7 @@ A. Tira del Punto Foto: **5×15 cm**. · B. Hora adicional en packs: se suma la 
 18. Equipos: 1 de cada servicio, 2 Selfie Mirror. → `negocio/empresa.md`. Medidas oficiales: sin confirmar (no urgente).
 19. Razón social y RUT: no se usan.
 20. Repo: **Opción B** (cerebro privado + carpeta pública solo para piezas aprobadas). Falta que el dueño cambie la visibilidad y cree la carpeta pública.
-21. **Aero360:** ¿también entrega la carpeta final con todos los videos (como la Plataforma 360)? Hoy los guiones dicen solo «al instante». [PENDIENTE]
-22. **Puertas de roble:** no hay foto real del conjunto con las puertas; el video de Ceremonia las nombra solo con voz y texto. Pedir foto. [PENDIENTE]
+21. **Aero360:** ¿también entrega la carpeta final con todos los videos (como la Plataforma 360)? Hoy los guiones dicen solo «al instante». [RESUELTO 5-dic: sí entrega la carpeta final]
+22. **Puertas de roble:** [RESUELTO 5-dic: el dueño envió 2 fotos y un video de novios saliendo por las puertas; ya se usan en el video de Ceremonia]
 23. **Selfie Mirror:** los clips de montaje (M33, M34) muestran nombres de otros clientes en el vinilo. Solo Karen y Franco tienen permiso confirmado. Decidir si se cambian. [PENDIENTE]
-24. **Videos explicativos:** guiones nuevos propuestos (gancho emocional + qué incluye); el dueño debe aprobarlos antes de gastar créditos en las voces. [PENDIENTE]
+24. **Videos explicativos:** [RESUELTO 5-dic: los 8 guiones y videos fueron aprobados por el dueño; ver `piezas/semana-03/borradores/explicativos/guiones-aprobados.md`]
