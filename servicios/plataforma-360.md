@@ -12,7 +12,7 @@ fuentes: [02_CATALOGO/01, actualización web 21-oct, fichas públicas, confirmac
 Sube a la plataforma (hasta **4 adultos por video**), posa o baila mientras la cámara gira, y recibe su video para compartir. Los extrovertidos la aman; el staff acompaña a los invitados.
 
 ## Incluye
-Operación por nuestro equipo · videos personalizados · iluminación · separadores para organizar el espacio · máquina de humo y burbujas (según restricciones del recinto) · entrega digital.
+Operación por nuestro equipo · videos personalizados · iluminación · separadores para organizar el espacio · máquina de humo y burbujas (según restricciones del recinto) · entrega digital **instantánea** (cada video llega al momento) y, al final del evento, **entrega de la carpeta con todos los videos** [CONFIRMADO, 4-dic, dueño].
 
 ## No incluye
 Pendrive (+$15.000). No asegurar capacidades distintas de las confirmadas.
