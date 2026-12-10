@@ -1,7 +1,7 @@
 ---
 tipo: servicio
 estado: activo
-actualizado: 2026-11-11
+actualizado: 2026-12-10
 fuentes: [02_CATALOGO/07 y 08, fichas públicas]
 ---
 # Ceremonia: arco hexagonal y puertas de roble
@@ -20,7 +20,7 @@ La estructura elegida, **instalación previa y retiro posterior** coordinados co
 Se revisan soporte, condiciones del suelo, viento, acceso, energía y espacio (≥ 3 × 3 m) antes de confirmar. No prometer montaje en cualquier lugar.
 
 ## Para qué eventos
-Matrimonios (ceremonia civil o simbólica), puntos de fotos en celebraciones.
+Matrimonios (ceremonia civil o simbólica), puntos de fotos en celebraciones. También se ha usado como **spot de fotos al aire libre con fotógrafo**: a media tarde se ve muy bien; **de noche cuesta lograr buenos resultados** porque la iluminación es mucha y las fotos pueden saturarse [CONFIRMADO, 10-dic, dueño]. No recomendarlo como spot nocturno.
 
 ## Frases aprobadas
 Título web: «Un marco para el gran sí.» · «El lugar donde empieza el recuerdo.» · «La estructura. Tu propia ambientación.»

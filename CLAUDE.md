@@ -69,7 +69,7 @@ Un agente que lea este cerebro debe saber: qué hacemos, qué servicios hay y cu
 3. Capacidades exactas: Aero360 máx. 12 · Plataforma 360 hasta 4 adultos por video · Fotocabina hasta 6 por sesión · Punto Foto más de 6 si el espacio lo permite.
 4. «Ilimitadas» solo «durante el servicio contratado». Punto Foto no es ilimitado: hasta 216 tiras impresas por evento, luego solo digital.
 5. Precios en el feed orgánico: no. En historias sí (nunca en destacadas) y en anuncios como «desde $…».
-6. Nada de urgencia o escasez falsas, rankings ni cifras de conversión inventadas.
+6. Nada de urgencia o escasez falsas, rankings ni cifras de conversión inventadas (salvo la serie propia «Ranking de servicios», solo con servicios de Herrera, aprobada el 10-dic).
 7. Nada se publica, se gasta ni se envía sin aprobación del dueño. Se trabaja **una semana a la vez, aprobando antes de producir**.
 
 ## Cómo trabajar una pieza (protocolo)

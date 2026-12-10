@@ -16,10 +16,10 @@ NUESTRO RANKING DE SERVICIOS PARA MATRIMONIOS GRANDES
 ## Orden
 7) Arco hexagonal · 6) Punto Foto · 5) Eco de Amor · 4) Plataforma 360 · 3) Selfie Mirror · 2) Aero360 · 1) Fotocabina
 
-## Guion hablado (voz de Pía, tuteo, unos 58 s) · cada puesto con su razón
+## Guion hablado (voz de Pía, tuteo, unos 55 s) · cada puesto con su razón
 1. «Este es nuestro ranking de servicios para matrimonios grandes. Y los tres primeros los dejo para el final.»
-2. «Séptimo: el Arco hexagonal. Es para la ceremonia, no para toda la fiesta.»
-3. «Sexto: el Punto Foto. Perfecto para un rincón decorado, aunque en un matrimonio grande hay servicios que llegan a más invitados a la vez.»
+2. «Séptimo: el Arco hexagonal. Está pensado para momentos de ceremonia o para un spot de fotos con fotógrafo, y se luce con luz de día. Así que si tienes algo así planeado, te viene bien.»
+3. «Sexto: el Punto Foto. Está pensado para un rincón que ya viene decorado, así que si en tu matrimonio hay un rincón especial, te puede servir.»
 4. «Quinto: Eco de Amor. El más emotivo, pero se vive en silencio y de a uno.»
 5. «Cuarto: la Plataforma 360. Videos al instante, con hasta 4 adultos por video.»
 6. «Tercero: el Selfie Mirror. Está toda la fiesta y todos quieren su foto.»
