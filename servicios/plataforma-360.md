@@ -34,7 +34,7 @@ Título web: «Tu fiesta. En todos los ángulos.» · Rótulo: «Plataforma 360 
 
 ## Di / no digas
 - ✅ «360» · «videos personalizados listos para compartir» · «nuestro equipo opera la plataforma».
-- ❌ prometer «caben todos» o cantidades distintas a 4 adultos · prometer humo/burbujas sin revisar el recinto · mezclar con Aero360 (en packs es **una u otra**).
+- ❌ prometer «caben todos» o cantidades distintas a 4 adultos · prometer humo/burbujas sin revisar el recinto · mezclar con Aero360 en un mismo pack (en las variantes del Pack Estrella la Aero360 **reemplaza** a la 360, no se suman).
 - [INTERNO] Ha perdido algo de popularidad por saturación del mercado: conviene diferenciarla por calidad real (cámara lenta, humo, luces) y por el acompañamiento del equipo.
 
 ## Ángulos de contenido

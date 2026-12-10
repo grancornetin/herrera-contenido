@@ -17,7 +17,7 @@ Son del dueño. Mandan sobre cualquier idea, tendencia o recomendación de una h
 ## Qué decir y qué no
 6. **No mencionar la pasarela / GlamCam** (en preparación).
 7. **No decir «backdrop».** Nosotros no hacemos backdrops ni decoración: el Punto Foto se instala frente al rincón o stand del cliente. Nunca decir que ponemos o personalizamos el fondo.
-8. **Los packs llevan solo Plataforma 360** (decir «Plataforma 360» o «360»). La Aero360 no entra en packs: se impulsa como servicio individual [CONFIRMADO, 12-nov].
+8. **Los packs llevan Plataforma 360** (decir «Plataforma 360» o «360»). **Desde el 10-dic [CONFIRMADO, dueño]** el Pack Estrella tiene dos variantes por reemplazo: **Aero360 en lugar de la 360** y **Punto Foto en lugar de la Fotocabina** (ver [[packs-y-combinaciones]]). Los demás packs no cambian; la Aero360 sigue vendiéndose también sola y siempre «sujeta al espacio» (3 × 3 m y 3 m de alto, recinto revisado).
 9. **Capacidades exactas:** Aero360 máx. 12 · Plataforma 360 hasta 4 adultos por video · Fotocabina hasta 6 por sesión · Punto Foto puede ser más de 6 si el espacio lo permite.
 10. «Ilimitadas» **solo** «durante el servicio contratado». Punto Foto: **hasta 216 tiras de 5×15 cm por evento**, después solo digital. Eco de Amor: mensajes de voz, nunca «ilimitados» ni «video».
 11. No afirmar catering, DJ, sonido, decoración ni organización integral de bodas.

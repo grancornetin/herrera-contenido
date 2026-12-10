@@ -16,7 +16,7 @@ fuentes: [fichas de servicios, actualización web 21-oct, reglas del dueño]
 | Selfie Mirror | «Espejo decorativo», «con tu propio teléfono», «todo el evento» | «Imprime», «tiene cámara», «interactivo», «Odessa mirror» |
 | Eco de Amor | «Mensajes de voz» | «Ilimitados», «video», plazo de entrega |
 | Ceremonia | «Estructura de madera; tú decides la ambientación» | «Incluye flores» |
-| Packs | «Plataforma 360» o «360»; «el Selfie Mirror permanece todo el evento» | «Todos los servicios durante todo el evento»; «ahorras $X»; Aero360 dentro de un pack |
+| Packs | «Plataforma 360» o «360»; «el Selfie Mirror permanece todo el evento» | «Todos los servicios durante todo el evento»; «ahorras $X»; Aero360 dentro de un pack que no sea una variante del Pack Estrella (10-dic) |
 | Dinero | «Más traslado», «abono de $25.000 que se descuenta», «saldo 48 h antes» | «Traslado gratis en tu comuna», «30 % de abono» |
 | Disponibilidad | «Revisamos disponibilidad con tu fecha, hora y lugar» | «Quedan 2 cupos», «últimas fechas» |
 | Prelanzamientos | (nada en público) | GlamCam, pasarela, Cápsula como activos |

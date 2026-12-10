@@ -23,7 +23,7 @@ fuentes: [tarifario consolidado (29-oct), actualización web 21-oct, fichas púb
 **Hora adicional de Eco de Amor:** valor de 1 h menos 20 %, redondeado al múltiplo de mil más cercano → $60.000 − 20 % = **$48.000** [CONFIRMADO la regla, 12-nov]. «—» = no hay tarifa publicada; no inventarla.
 
 ## Packs (valor final del conjunto)
-Ver tabla completa en [[packs-y-combinaciones]]. Pack Estrella: 2 h $300.000 · 3 h $430.000. Dúo Fiesta: 2 h $250.000 · 3 h $380.000.
+Ver tabla completa en [[packs-y-combinaciones]]. Pack Estrella: 2 h $300.000 · 3 h $430.000 (con Aero360 igual; con Punto Foto 2 h $260.000 · 3 h $370.000). Dúo Fiesta: 2 h $250.000 · 3 h $380.000.
 
 ## Opcionales
 Álbum Fotocabina +$30.000 · Pendrive personalizado $15.000 · Fotos imantadas $15.000 por todo el evento. Ver [[extras-y-opcionales]].
@@ -36,7 +36,7 @@ Abono fijo **$25.000** (se descuenta del total) · saldo 48 h antes. Ver [[como-
 - **Web:** precios como **«desde $…»** [CONFIRMADO, 12-nov] (el «desde» es la tarifa más baja publicada, normalmente la de 1 h).
 - **Redes:** precios solo en historias.
 - **Anuncios:** valores «desde» claros; avisar «más traslado».
-- **Packs:** solo con Plataforma 360 (sin Aero360) [CONFIRMADO, 12-nov].
+- **Packs:** con Plataforma 360; el Pack Estrella tiene variantes con Aero360 y/o Punto Foto (10-dic) [CONFIRMADO, dueño].
 
 ## Contradicciones ya resueltas (manda lo más nuevo)
 | Tema | Antes | Vigente |
@@ -45,7 +45,7 @@ Abono fijo **$25.000** (se descuenta del total) · saldo 48 h antes. Ver [[como-
 | IVA | «no confirmado» | Netos; empresas +19 % (21-oct) |
 | Impresiones Punto Foto | «108 hojas 4×6» | **Hasta 216 tiras de 5×15 cm** (21-oct; medida reconfirmada 12-nov) |
 | Hora adicional Eco de Amor | «a cotizar» | **$48.000** (1 h − 20 %, 12-nov) |
-| Aero360 en packs | «360 o Aero360» | **Solo Plataforma 360** en packs (12-nov) |
+| Aero360 en packs | «360 o Aero360» → solo 360 (12-nov) | **Solo en las variantes del Pack Estrella**, como reemplazo de la 360 y al mismo precio (10-dic) |
 | Hora adicional Punto Foto | «a cotizar» | **$70.000** sujeta a papel (21-oct) |
 | Pendrive | «sin tarifa» | **$15.000** (15-oct) |
 | Capacidad Aero360 | «10 o 12» | **Máx. 12** (21-oct) |

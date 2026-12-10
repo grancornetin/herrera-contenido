@@ -54,7 +54,7 @@ Un agente que lea este cerebro debe saber: qué hacemos, qué servicios hay y cu
 - **Quiénes:** Herrera Producciones, base en Talca / San Clemente, trabajamos en el Maule (evaluamos fuera). Instagram `@herrera.producciones`. WhatsApp +56 9 5534 7032 · https://wa.me/message/MGETLZAA7XJ2A1.
 - **Qué vendemos:** no el arriendo de una máquina: **lo que vive el invitado y el recuerdo que queda**. Entretención y recuerdos para eventos. Prioridad: matrimonios (sobre todo +100 invitados); también empresas, escolares, cumpleaños, baby showers, bautizos, galas.
 - **Servicios activos (8):** Fotocabina · Punto Foto (nuevo, lanzado 22-oct-2026) · Plataforma 360 · Aero360 · Selfie Mirror · Eco de Amor · Arco hexagonal y Puertas de roble + arco (ceremonia) · extras (álbum, pendrive, fotos imantadas, horas adicionales).
-- **Packs (8):** Dúo Content, Dúo de Fotos, Dúo Fiesta, Dúo Fiesta Digital, Dúo Digital, Pack Estrella, Todo Incluido Fotocabina, Todo Incluido Punto Foto. **Todos llevan Plataforma 360; la Aero360 se vende sola.**
+- **Packs (8):** Dúo Content, Dúo de Fotos, Dúo Fiesta, Dúo Fiesta Digital, Dúo Digital, Pack Estrella, Todo Incluido Fotocabina, Todo Incluido Punto Foto. **Todos llevan Plataforma 360, salvo las variantes del Pack Estrella (desde el 10-dic): con Aero360 en lugar de la 360 y/o con Punto Foto en lugar de la Fotocabina.** La Aero360 también se vende sola.
 - **Foco 2026-27:** matrimonios + más peso a empresas, malls, sindicatos y activaciones. Tú en público, usted en WhatsApp.
 - **En camino (no anunciar como activos):** GlamCam / pasarela slow motion y Cápsula de Recuerdos (video guestbook). Ver `en-camino/`.
 - **Dinero:** precios netos en CLP; particulares sin IVA, empresas con boleta/factura +19 %; traslado siempre aparte; abono fijo $25.000 que se descuenta; saldo 48 h antes. Detalle en `precios/`.
@@ -65,7 +65,7 @@ Un agente que lea este cerebro debe saber: qué hacemos, qué servicios hay y cu
 
 ## Reglas que nunca se rompen (versión corta; completas en `reglas/reglas-de-oro.md`)
 1. Solo material real de eventos; nada inventado; sin filtros que cambien el color. Única excepción: las creadoras digitales como presentadoras (nunca como clientas ni testimonio).
-2. No decir «matrimonio real», ni mencionar la pasarela, ni «backdrop»; los packs llevan solo Plataforma 360 (nunca Aero360).
+2. No decir «matrimonio real», ni mencionar la pasarela, ni «backdrop»; los packs llevan Plataforma 360; la Aero360 solo entra como reemplazo en las variantes del Pack Estrella (10-dic).
 3. Capacidades exactas: Aero360 máx. 12 · Plataforma 360 hasta 4 adultos por video · Fotocabina hasta 6 por sesión · Punto Foto más de 6 si el espacio lo permite.
 4. «Ilimitadas» solo «durante el servicio contratado». Punto Foto no es ilimitado: hasta 216 tiras impresas por evento, luego solo digital.
 5. Precios en el feed orgánico: no. En historias sí (nunca en destacadas) y en anuncios como «desde $…».

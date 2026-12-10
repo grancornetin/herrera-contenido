@@ -5,7 +5,7 @@ fuentes: [actualización web 21-oct §6, 04_ATENCION_Y_VENTAS/01]
 ---
 # Qué recomendar según el tipo de evento
 
-Son **orientaciones de experiencia**, no reglas técnicas ni garantías. Los packs llevan solo Plataforma 360; donde aquí aparece Aero360 es **como servicio individual** aparte [CONFIRMADO, 12-nov].
+Son **orientaciones de experiencia**, no reglas técnicas ni garantías. Los packs llevan Plataforma 360; la Aero360 es un servicio individual aparte y, desde el 10-dic, reemplazo de la 360 en las variantes del Pack Estrella [CONFIRMADO, dueño].
 
 ## Matrimonios
 Escala [CONFIRMADO, 12-nov]:

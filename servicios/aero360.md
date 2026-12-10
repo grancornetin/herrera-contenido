@@ -6,7 +6,7 @@ fuentes: [02_CATALOGO/02, actualización web 21-oct, fichas públicas, CONTEXTO_
 ---
 # Aero360
 
-**Qué es:** video 360 con **estructura aérea**: la cámara trabaja **desde arriba** y captura una toma amplia donde participa un grupo. Alternativa a la Plataforma 360 con igual tarifa. **Son el mismo servicio de base** [CONFIRMADO, 10-dic, dueño]: las dos entregan el video al instante, pueden llevar burbujas y humo e incluyen iluminación. Lo que cambia: la Aero360 recibe más gente (hasta 12), se adapta mejor al aire libre y a suelos irregulares, y su única desventaja es la altura que necesita. Es de los servicios que el dueño quiere **empujar** y el que prefiere por la libertad de movimiento [INTERNO]. **Desde el 12-nov no forma parte de ningún pack: se impulsa como servicio individual** [CONFIRMADO].
+**Qué es:** video 360 con **estructura aérea**: la cámara trabaja **desde arriba** y captura una toma amplia donde participa un grupo. Alternativa a la Plataforma 360 con igual tarifa. **Son el mismo servicio de base** [CONFIRMADO, 10-dic, dueño]: las dos entregan el video al instante, pueden llevar burbujas y humo e incluyen iluminación. Lo que cambia: la Aero360 recibe más gente (hasta 12), se adapta mejor al aire libre y a suelos irregulares, y su única desventaja es la altura que necesita. Es de los servicios que el dueño quiere **empujar** y el que prefiere por la libertad de movimiento [INTERNO]. **Se impulsa como servicio individual; desde el 10-dic puede reemplazar a la Plataforma 360 en el Pack Estrella** (variantes, mismo precio) [CONFIRMADO, dueño]. Siempre sujeta al espacio (3 × 3 m y 3 m de alto, recinto revisado).
 
 ## Qué vive el invitado
 Entra a la zona delimitada, se mueve libre y la cámara aérea lo registra con luces de neón, humo y burbujas. Máximo **12 personas** [CONFIRMADO]: no decir «caben todos».
@@ -31,7 +31,7 @@ Título web: «Tu celebración. Desde otra perspectiva.» · «La energía del g
 
 ## Di / no digas
 - ✅ «hasta 12 personas» · «las dos necesitan 3 × 3 m; la Aero360 además 3 m de alto» · «desde arriba» · «sujeto al espacio y a las condiciones del lugar».
-- ❌ «todos entran en la toma» (ya hubo historias que lo decían: es impreciso) · confirmar la instalación sin conocer el recinto · inventar altura libre u otras medidas · ofrecerla dentro de un pack (los packs llevan solo Plataforma 360).
+- ❌ «todos entran en la toma» (ya hubo historias que lo decían: es impreciso) · confirmar la instalación sin conocer el recinto · inventar altura libre u otras medidas · ofrecerla en un pack que no sea una variante del Pack Estrella (los demás packs llevan Plataforma 360).
 
 ## Ángulos de contenido
 Vista desde arriba, «antes vs después» del montaje, POV interno + externo, áreas verdes, grupos grandes. Ver [[banco-de-ideas]]. Dato propio: «Te presentamos la nueva Aero360» (oct-2024) rindió 3,9× la mediana de la cuenta. Ya hay reel (4-nov).
