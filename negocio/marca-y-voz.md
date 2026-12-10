@@ -27,7 +27,7 @@ fuentes: [kit de marca (21-sep), 07_MARCA_Y_MARKETING/01, actualización web 21-
 
 ## Voz
 **Español de Chile, tuteo, cercana, cálida, clara y elegante.** Habla de diversión, protagonismo y recuerdos. Resuelve la duda y lleva a una acción; no muestra el catálogo entero por defecto.
-- Beneficio y recuerdo, **sin urgencia falsa, sin rankings, sin cifras de conversión inventadas**.
+- Beneficio y recuerdo, **sin urgencia falsa, sin cifras de conversión inventadas, sin rankings** (salvo la serie propia «Top 5», solo con servicios de Herrera, aprobada el 10-dic).
 - Pack Estrella: el eje es que la entretención está bien cubierta por experiencias complementarias; «un solo proveedor» es un beneficio secundario.
 - Variedad de servicios para que **cada invitado participe a su manera**: los extrovertidos en 360/Aero360 (abiertas), los más tímidos en Eco de Amor o la Fotocabina (más privadas).
 - Segmentar por contexto del evento y necesidad observable, no por estereotipos de género.

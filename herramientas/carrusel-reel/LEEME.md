@@ -1,0 +1,2 @@
+# Generadores del carrusel, el reel y las stories (semana 3, 9-10 dic)
+Scripts de Python + ffmpeg que arman, desde los clips reales de `medios/`, el carrusel en video «¿Plataforma 360 o Aero360?», el reel del mismo tema y las stories del 9-dic. Usan rutas de la sesión de trabajo (hay que ajustarlas si se vuelven a correr). `carrusel/carrusel.py` trae las funciones comunes (fuentes, degradado, contraste); los demás scripts la importan.

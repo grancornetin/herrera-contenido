@@ -1,12 +1,12 @@
 ---
 tipo: servicio
 estado: activo
-actualizado: 2026-11-11
+actualizado: 2026-12-10
 fuentes: [02_CATALOGO/01, actualización web 21-oct, fichas públicas, confirmación 17-oct]
 ---
 # Plataforma 360
 
-**Qué es:** los invitados suben a una plataforma y **una cámara gira alrededor de ellos** para crear videos dinámicos y personalizados, con luces, humo y burbujas. **Opera nuestro equipo** (no el cliente) [CONFIRMADO 17-oct]. En redes y packs se dice **«360»**.
+**Qué es:** los invitados suben a una plataforma y **una cámara gira alrededor de ellos** para crear videos dinámicos y personalizados, con luces, humo y burbujas. **Opera nuestro equipo** (no el cliente) [CONFIRMADO 17-oct]. En redes y packs se dice **«360»**. **Es el mismo servicio de base que la Aero360** [CONFIRMADO, 10-dic, dueño]: video al instante, burbujas y humo, iluminación incluida; la Plataforma se acomoda mejor a salones y suelos parejos, y la Aero360 a aire libre, terrenos irregulares y grupos grandes.
 
 ## Qué vive el invitado
 Sube a la plataforma (hasta **4 adultos por video**), posa o baila mientras la cámara gira, y recibe su video para compartir. Los extrovertidos la aman; el staff acompaña a los invitados.
@@ -21,7 +21,7 @@ Pendrive (+$15.000). No asegurar capacidades distintas de las confirmadas.
 Plataforma giratoria, cámara, iluminación, separadores, humo, burbujas. Clips de referencia en 120 fps (cámara lenta real). Con dos servicios activos, un operador por servicio.
 
 ## Qué necesita el lugar
-**Suelo plano** (en pasto se vuelve inestable y los videos salen movidos), 3 × 3 m, energía, **señal para el QR**. Interior ideal, también grupos pequeños. Restricciones de humo/burbujas del recinto.
+**Suelo plano** (en pasto se vuelve inestable y los videos salen movidos), 3 × 3 m (sin requisito de altura; la Aero360 sí pide 3 m de alto), energía, **señal para el QR**. Interior ideal, también grupos pequeños. Restricciones de humo/burbujas del recinto.
 
 ## Precios (CLP, netos, + traslado)
 1 h $90.000 · 2 h $120.000 · 3 h $180.000 · 4 h $240.000 [CALCULADO] · hora adicional $60.000. Ver [[tarifario-vigente]].

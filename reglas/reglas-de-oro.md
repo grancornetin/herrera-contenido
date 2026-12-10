@@ -22,7 +22,7 @@ Son del dueño. Mandan sobre cualquier idea, tendencia o recomendación de una h
 10. «Ilimitadas» **solo** «durante el servicio contratado». Punto Foto: **hasta 216 tiras de 5×15 cm por evento**, después solo digital. Eco de Amor: mensajes de voz, nunca «ilimitados» ni «video».
 11. No afirmar catering, DJ, sonido, decoración ni organización integral de bodas.
 12. **Precios:** no en el feed orgánico; **sí en anuncios como «desde $…»** [CONFIRMADO, 12-nov]; en historias, y **la story de precios nunca va en destacadas** (cambian). Siempre «más traslado»; particulares sin IVA, empresas +19 %.
-13. No prometer disponibilidad, plazos de entrega, mediciones, alturas, ni cobertura gratis. No inventar descuentos, rankings, «más vendido» con cifras, reservas ni cifras de conversión.
+13. No prometer disponibilidad, plazos de entrega, mediciones, alturas, ni cobertura gratis. No inventar descuentos, rankings (salvo la serie propia «Top 5» aprobada el 10-dic: solo servicios de Herrera, sin cifras ni comparación con terceros), «más vendido» con cifras, reservas ni cifras de conversión.
 14. **Sin urgencia ni escasez falsas.** No presionar.
 15. No segmentar ni escribir con estereotipos de género: por contexto del evento y necesidad.
 15b. **Trato:** en redes, anuncios y web se **tutea**; en WhatsApp con clientes se habla de **usted** [CONFIRMADO, 12-nov].
