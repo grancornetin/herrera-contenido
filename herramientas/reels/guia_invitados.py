@@ -59,7 +59,7 @@ C['m10'] = 'fotocabina/m10-extracto-sesion-fotocabina.mp4'
 C['m16'] = 'fotocabina/m16-fotocabina-vista-interna.mp4'
 C['m30'] = 'punto-foto/m30-puntofoto-sesion-grupal.mp4'
 C['m26'] = 'plataforma-360/m26-plataforma-360-pov-final-2.mp4'
-C['m23'] = 'plataforma-360/m23-plataforma-360-novios.mp4'
+C['m25'] = 'plataforma-360/m25-plataforma-360-pov-externo-con-staff.mp4'
 C['m08'] = 'eco-de-amor/m08-eco-de-amor-clese-view-de-grabado.mp4'
 C['m14'] = 'fotocabina/m14-fotocabina-solo-totem.mp4'
 C['m32'] = 'selfie-mirror/m32-selfie-mirror-foto-de-uso.jpg'
@@ -135,7 +135,9 @@ def ajustar(txt, base):
 
 def titulo(lineas, sub=None):
     t = [(X, 1385 + 78 * i, l, ajustar(l, 72), WHITE) for i, l in enumerate(lineas)]
-    if sub: t.append((X, 1385 + 78 * (len(lineas) - 1) + 56, sub, mont(28), WHITE))
+    subs = sub if isinstance(sub, list) else ([sub] if sub else [])
+    for j, ss in enumerate(subs):
+        t.append((X, 1385 + 78 * (len(lineas) - 1) + 56 + 40 * j, ss, mont(28), WHITE))
     return t
 
 plan = [
@@ -143,9 +145,9 @@ plan = [
     ([(X, 1225, 'MATRIMONIOS', mont(30), CH), (X, 1310, '¿Cuántos servicios', ajustar('¿Cuántos servicios', 80), WHITE), (X, 1394, 'necesita tu matri?', ajustar('¿Cuántos servicios', 80), WHITE)],
      dict(pill=('Depende de tus invitados', 1420), y0=1080, y1=1320), [('m40', 0.0, 6)], None),
     (titulo(['Con un servicio basta'], 'Fotocabina, Punto Foto o Plataforma 360'), dict(y0=1000, y1=1260), [('m13', 1.5, 5), ('m30', 3.0, 3), ('m10', 2.0, 3)], ('MENOS DE', 0, 60, False)),
-    (titulo(['Un dúo de experiencias'], 'Por ejemplo, fotos impresas y video 360'), dict(y0=1000, y1=1260), [('m19', 1.0, 5), ('m26', 1.0, 3), ('m16', 0.2, 3)], ('DE 60 A', 60, 90, False)),
+    (titulo(['Un dúo de experiencias'], ['Combina dos entre Fotocabina, Punto Foto,', 'Plataforma 360, Aero360 o Selfie Mirror']), dict(y0=1000, y1=1260), [('m19', 1.0, 5), ('m26', 1.0, 3), ('m16', 0.2, 3)], ('DE 60 A', 60, 90, False)),
     (titulo(['Un dúo o el Pack Estrella'], 'Fotocabina, Plataforma 360 y Selfie Mirror'), dict(y0=1000, y1=1260), [('m39', 6.0, 5), ('m24', 3.5, 3), ('m35', 1.0, 3)], ('DE 90 A', 90, 120, False)),
-    (titulo(['Todo Incluido'], 'Fotos, videos, selfies y mensajes de voz'), dict(y0=1000, y1=1260), [('m12', 1.6, 5), ('m23', 2.0, 3), ('m32', 0, 3), ('m08', 2.5, 3)], ('MÁS DE', 120, 120, True)),
+    (titulo(['Todo Incluido'], ['Fotocabina, Plataforma 360, Selfie Mirror', 'y Eco de Amor']), dict(y0=1000, y1=1260), [('m12', 1.6, 5), ('m25', 5.2, 3), ('m32', 0, 3), ('m08', 2.5, 3)], ('MÁS DE', 120, 120, True)),
     ([(X, 1310, 'Cuéntanos cuántos', ajustar('Cuéntanos cuántos', 76), WHITE), (X, 1392, 'invitados tienes', ajustar('Cuéntanos cuántos', 76), WHITE)],
      dict(pill=('Escríbenos por WhatsApp', 1420), y0=1080, y1=1320), [('m14', 0.5, 8)], None),
 ]
@@ -160,5 +162,5 @@ unir(secs, durs, XF, 'mudo.mp4', trans='smoothleft')
 dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', 'mudo.mp4'], capture_output=True, text=True).stdout)
 subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-i', 'mudo.mp4', '-i', MUSICA, '-filter_complex',
                 f'[1:a]atrim=0:{dur},afade=t=out:st={dur - 1.2}:d=1.2[a]', '-map', '0:v', '-map', '[a]', '-c:v', 'copy',
-                '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', 'reel-guia-invitados-v5.mp4'], check=True)
+                '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', 'reel-guia-invitados-v6.mp4'], check=True)
 print('duración', dur)
