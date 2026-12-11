@@ -27,14 +27,14 @@ sora = lambda s: F('sora-800.ttf', s); mont = lambda s: F('montserrat-600.ttf', 
 _d = ImageDraw.Draw(Image.new('RGB', (4, 4)))
 tw = lambda t, f: _d.textlength(t, font=f)
 
-def banda(y0, y1, a, base=40):
+def banda(y0, y1, a, base=0):
     arr = np.zeros((H, W, 4), np.uint8); arr[..., 0] = 12; arr[..., 1] = 10; arr[..., 2] = 9
     y = np.arange(H, dtype=float); t = np.clip((y - y0) / float(y1 - y0), 0, 1); t = t * t * (3 - 2 * t)
     al = base + (a - base) * t
-    al = np.maximum(al, np.clip((300 - y) / 300.0, 0, 1) * 120)   # sombra arriba para el logo
+    al = np.maximum(al, np.clip((340 - y) / 140.0, 0, 1) * 70)    # sombra suave detrás del logo
     arr[..., 3] = al[:, None].astype(np.uint8); return Image.fromarray(arr, 'RGBA')
 
-def capa(textos, pill=None, y0=820, y1=1140, a=215, lineas=None):
+def capa(textos, pill=None, y0=1040, y1=1300, a=190, lineas=None):
     im = banda(y0, y1, a)
     sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(sh)
     for x, y, t, f, c in textos: sd.text((x, y), t, font=f, fill=(0, 0, 0, 150), anchor='ls')
@@ -47,7 +47,7 @@ def capa(textos, pill=None, y0=820, y1=1140, a=215, lineas=None):
         txt, py = pill; f = mont(34); w = int(tw(txt, f)) + 72
         d.rounded_rectangle((X, py, X + w, py + 76), radius=38, fill=CH + (255,)); d.text((X + 36, py + 40), txt, font=f, fill=ESP + (255,), anchor='lm')
     lg = Image.open(LOGO).convert('RGBA'); lg = lg.crop(lg.getbbox()); w = 280; h = int(lg.height * w / lg.width)
-    im.alpha_composite(lg.resize((w, h), Image.LANCZOS), (int(W / 2 - w / 2), 150))
+    im.alpha_composite(lg.resize((w, h), Image.LANCZOS), (int(W / 2 - w / 2), 240))
     return im
 
 
@@ -97,14 +97,14 @@ def contador(n, etiqueta, a, b, mas=False, frames=36):
         pop = 1.0 + (0.14 * max(0.0, 1 - abs(t - 0.9) / 0.12) if t >= 0.78 else 0.0)
         im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
         txt = f'{v}' + ('+' if mas and t >= 0.8 else '')
-        f = sora(int(210 * pop))
+        f = sora(int(170 * pop))
         sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(sh)
-        sd.text((X, 1070), txt, font=f, fill=(0, 0, 0, 160), anchor='ls')
+        sd.text((X, 1300), txt, font=f, fill=(0, 0, 0, 160), anchor='ls')
         im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(12))); dr = ImageDraw.Draw(im)
-        dr.text((X, 1070), txt, font=f, fill=CH + (255,), anchor='ls')
-        lab = mont(34); dr.text((X + 6, 850), etiqueta, font=lab, fill=WHITE + (255,), anchor='ls')
+        dr.text((X, 1300), txt, font=f, fill=CH + (255,), anchor='ls')
+        lab = mont(30); dr.text((X + 4, 1130), etiqueta, font=lab, fill=WHITE + (255,), anchor='ls')
         wn = dr.textlength(txt, font=f)
-        dr.text((X + wn + 24, 1060), 'invitados', font=mont(40), fill=WHITE + (255,), anchor='ls')
+        dr.text((X + wn + 22, 1292), 'invitados', font=mont(36), fill=WHITE + (255,), anchor='ls')
         im.save(f'{d}/{i:03d}.png')
     return d
 
@@ -127,21 +127,27 @@ def tramo(n, clips, png, extra_final, cont=None, blur=False):
                     '-an', '-c:v', 'libx264', '-crf', '18', '-r', '30', f'tramo{n}.mp4'], check=True)
     return f'tramo{n}.mp4', sum(durs)
 
+MAXW = W - X - 150   # margen derecho libre para los botones de Instagram
+def ajustar(txt, base):
+    sz = base
+    while tw(txt, sora(sz)) > MAXW and sz > 40: sz -= 2
+    return sora(sz)
+
 def titulo(lineas, sub=None):
-    t = [(X, 1170 + 92 * i, l, sora(80), WHITE) for i, l in enumerate(lineas)]
-    if sub: t.append((X, 1170 + 92 * len(lineas) - 20, sub, mont(30), WHITE))
+    t = [(X, 1385 + 78 * i, l, ajustar(l, 72), WHITE) for i, l in enumerate(lineas)]
+    if sub: t.append((X, 1385 + 78 * (len(lineas) - 1) + 56, sub, mont(28), WHITE))
     return t
 
 plan = [
     # (textos, kwargs capa, clips [(clave, inicio, golpes)], contador)
-    ([(X, 1050, 'MATRIMONIOS', mont(30), CH), (X, 1160, '¿Cuántos servicios', sora(88), WHITE), (X, 1258, 'necesita tu matri?', sora(88), WHITE)],
-     dict(pill=('Depende de tus invitados', 1310)), [('m40', 0.0, 6)], None),
-    (titulo(['Con un servicio basta'], 'Fotocabina, Punto Foto o Plataforma 360'), dict(y0=640, y1=980), [('m13', 1.5, 5), ('m30', 3.0, 3), ('m10', 2.0, 3)], ('MENOS DE', 0, 60, False)),
-    (titulo(['Un dúo de experiencias'], 'Por ejemplo, fotos impresas y video 360'), dict(y0=640, y1=980), [('m19', 1.0, 5), ('m26', 1.0, 3), ('m16', 0.2, 3)], ('DE 60 A', 60, 90, False)),
-    (titulo(['Un dúo o el Pack Estrella'], 'Fotocabina, Plataforma 360 y Selfie Mirror'), dict(y0=640, y1=980), [('m39', 6.0, 5), ('m24', 3.5, 3), ('m35', 1.0, 3)], ('DE 90 A', 90, 120, False)),
-    (titulo(['Todo Incluido'], 'Fotos, videos, selfies y mensajes de voz'), dict(y0=640, y1=980), [('m12', 1.6, 5), ('m23', 2.0, 3), ('m32', 0, 3), ('m08', 2.5, 3)], ('MÁS DE', 120, 120, True)),
-    ([(X, 1180, 'Cuéntanos cuántos', sora(80), WHITE), (X, 1270, 'invitados tienes', sora(80), WHITE)],
-     dict(pill=('Escríbenos por WhatsApp', 1330)), [('m14', 0.5, 8)], None),
+    ([(X, 1225, 'MATRIMONIOS', mont(30), CH), (X, 1310, '¿Cuántos servicios', ajustar('¿Cuántos servicios', 80), WHITE), (X, 1394, 'necesita tu matri?', ajustar('¿Cuántos servicios', 80), WHITE)],
+     dict(pill=('Depende de tus invitados', 1420), y0=1080, y1=1320), [('m40', 0.0, 6)], None),
+    (titulo(['Con un servicio basta'], 'Fotocabina, Punto Foto o Plataforma 360'), dict(y0=1000, y1=1260), [('m13', 1.5, 5), ('m30', 3.0, 3), ('m10', 2.0, 3)], ('MENOS DE', 0, 60, False)),
+    (titulo(['Un dúo de experiencias'], 'Por ejemplo, fotos impresas y video 360'), dict(y0=1000, y1=1260), [('m19', 1.0, 5), ('m26', 1.0, 3), ('m16', 0.2, 3)], ('DE 60 A', 60, 90, False)),
+    (titulo(['Un dúo o el Pack Estrella'], 'Fotocabina, Plataforma 360 y Selfie Mirror'), dict(y0=1000, y1=1260), [('m39', 6.0, 5), ('m24', 3.5, 3), ('m35', 1.0, 3)], ('DE 90 A', 90, 120, False)),
+    (titulo(['Todo Incluido'], 'Fotos, videos, selfies y mensajes de voz'), dict(y0=1000, y1=1260), [('m12', 1.6, 5), ('m23', 2.0, 3), ('m32', 0, 3), ('m08', 2.5, 3)], ('MÁS DE', 120, 120, True)),
+    ([(X, 1310, 'Cuéntanos cuántos', ajustar('Cuéntanos cuántos', 76), WHITE), (X, 1392, 'invitados tienes', ajustar('Cuéntanos cuántos', 76), WHITE)],
+     dict(pill=('Escríbenos por WhatsApp', 1420), y0=1080, y1=1320), [('m14', 0.5, 8)], None),
 ]
 secs, durs = [], []
 for n, (textos, kw, clips, cont) in enumerate(plan, 1):
@@ -154,5 +160,5 @@ unir(secs, durs, XF, 'mudo.mp4', trans='smoothleft')
 dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', 'mudo.mp4'], capture_output=True, text=True).stdout)
 subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-i', 'mudo.mp4', '-i', MUSICA, '-filter_complex',
                 f'[1:a]atrim=0:{dur},afade=t=out:st={dur - 1.2}:d=1.2[a]', '-map', '0:v', '-map', '[a]', '-c:v', 'copy',
-                '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', 'reel-guia-invitados-v4.mp4'], check=True)
+                '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', 'reel-guia-invitados-v5.mp4'], check=True)
 print('duración', dur)

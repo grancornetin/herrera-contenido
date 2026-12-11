@@ -25,6 +25,7 @@ Mejores horas según Metricool (pocos datos, tendencia): 10:00 en días hábiles
 - Portada: fotograma real limpio. El llamado «Escríbenos por WhatsApp» va en el caption.
 - **Publicación de reels [CONFIRMADO, 13-nov; reemplaza la del 12-nov]:** la **música va dentro del video** (disco/funk, cortes al ritmo) y el reel se programa en Metricool con **publicación automática** (el dueño no quiere que le avise para publicarlo a mano). Recordatorio de calidad para el dueño: en Instagram, «Subir con la máxima calidad» activado.
 - **[CONFIRMADO, 11-dic]** Cada video a **pantalla completa 9:16**, sin cuadrículas ni pantallas divididas, y con **transiciones suaves** (fundidos) en vez de cortes bruscos; siempre con música. **No repetir clips dentro de un mismo reel** (se siente pobre) y variar las tomas de la 360. En guías por tramos, marcar el cambio con algo visible (por ejemplo, un contador que sube).
+- **Texto sobre el video [CONFIRMADO, 11-dic]:** lo más abajo posible sin entrar en la zona segura de Instagram (el texto termina cerca de y = 1470 de 1920; 150 px libres a la derecha para los botones; logo desde y = 240). El fondo oscuro va solo detrás del texto: los gráficos no deben tapar el clip. Ningún texto puede llegar al borde.
 - Formato 1080 × 1920. Los clips originales son verticales; los del celular en HDR se pasan a SDR **antes** de montar (si no, el render se atasca).
 
 **Carruseles**

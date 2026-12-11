@@ -1,4 +1,4 @@
-# Reel sáb 19-dic · «¿Cuántos servicios necesita tu matri?» · v4 BORRADOR (11-dic)
+# Reel sáb 19-dic · «¿Cuántos servicios necesita tu matri?» · v5 BORRADOR (11-dic)
 29,3 s · 1080 × 1920 · música disco-funk dentro del video · cada clip a pantalla completa 9:16. Generador: `herramientas/reels/guia_invitados.py`.
 Cambios del dueño sobre la v3 (11-dic): los tramos pasaban muy rápido y el cambio era sutil → **contador grande de invitados** que sube en cada tramo (0→60, 60→90, 90→120, 120+) con un golpe al llegar, tramos más largos, **deslizamiento suave** entre tramos y fundido entre clips; **ningún clip repetido** y más variedad de la 360 (la v3 repetía a la chica de negro bailando).
 | Tramo | Contador | Clips (cada uno una sola vez) | Texto |
@@ -9,6 +9,7 @@ Cambios del dueño sobre la v3 (11-dic): los tramos pasaban muy rápido y el cam
 | 3 | DE 90 A 90→120 | M39 cabina grupo · M24 360 · M35 espejo de Karen y Franco | Un dúo o el Pack Estrella |
 | 4 | MÁS DE 120+ | M12 cabina · M23 360 novios · M32 foto del espejo · M08 Eco de Amor | Todo Incluido |
 | Cierre | — | M14 tótem desenfocado | Cuéntanos cuántos invitados tienes · Escríbenos por WhatsApp |
+**v5 (11-dic):** todo el texto bajó al tercio inferior (termina cerca de y = 1470 de 1920, fuera de la zona que tapan el caption y los botones), margen derecho de 150 px libre para los botones, títulos largos se achican para no llegar al borde, logo bajado a y = 240 y fondo oscuro solo detrás del texto para que el clip se vea entero.
 Evitados: M36, M33, M34 (nombres de otras parejas en el vinilo), M22 (marca de agua de CapCut), M15 y M21 (gente de espalda), M25 (sale el equipo), M37 (misma escena que M13).
 
 ## Caption propuesto
