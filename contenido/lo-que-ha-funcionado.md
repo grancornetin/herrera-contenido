@@ -1,6 +1,6 @@
 ---
 tipo: contenido
-actualizado: 2026-11-12
+actualizado: 2026-12-11
 fuentes: [matriz de viralidad v2 (corte 5-nov), analíticas @herrera.producciones (4-nov), calendario semana 1 v3, Metricool sep–nov]
 ---
 # Lo que ha funcionado (y lo que no)
@@ -57,6 +57,28 @@ Lectura: escribir/separar fecha ayuda; «comenta una palabra» no. Cuidado: son 
 - Rendimiento de portadas y edición.
 - Si la voz de la creadora digital ayuda o frena (prueba pendiente; en la semana 1 se probó solo música).
 - Si el algoritmo de esta semana cambia lo anterior.
+
+## Datos al 11-dic-2026 (Metricool, reels orgánicos)
+| Fecha (hora de Chile) | Reel | Personas | Pasa los 3 s | Tiempo medio | Guardados / compartidos |
+|---|---|---:|---:|---:|---|
+| 6-dic 09:35 | «Esto no puede faltar en tu evento» (G7) | **1.378** | **62 %** | **7,8 s** | 3 / 2 |
+| 3-dic 13:27 | «3 infaltables para tu evento» (G7, mismo video) | 543 | 27,5 % | 4,1 s | 2 / 1 |
+| 13-nov 21:04 | Fotocabina para empresas | 134 | 33 % | 6,2 s | 1 / 0 |
+| 13-nov 18:31 | Reel de prueba (G7) | 306 | 62 % | 9,0 s | 0 / 0 |
+| 22-oct 18:30 | Presentación Punto Foto | 443 | 41 % | 8,2 s | 1 / 0 |
+| 26-oct 18:31 | «Esto pasa cuando hay Fotocabina» | 344 | 40 % | 5,1 s | 0 / 2 |
+Lectura: el mismo video (G7) rindió 2,5 veces más el 6-dic que el 3-dic; no se puede saber si fue la hora, la portada o el día. Lo constante en los mejores: **más de 60 % pasa los 3 primeros segundos**. Envíos y guardados siguen casi en cero. Metricool no tiene competidores configurados (0 datos de otras cuentas). Mejores horas para la semana del 14 al 20 de dic: pico de 20:00 a 22:00 todos los días (21:00 el más alto); 18:00–19:00 algo más abajo.
+
+## Investigación del nicho (11-dic-2026)
+Lo que se leyó, con su fuente. Son guías de afuera, no pruebas sobre nuestra cuenta.
+- **Señales de Instagram:** Adam Mosseri (jefe de Instagram) nombró como principales el tiempo de visualización, los «me gusta» por alcance y los **envíos por alcance**; los envíos pesan algo más para llegar a no seguidores. Fuentes: [Social Media Today, 22-ene-2025](https://www.socialmediatoday.com/news/instagram-shares-algorithm-2025/738034/) · [Search Engine Journal, jul-2024](https://www.searchenginejournal.com/instagram-algorithm-shift-why-sends-matter-more-than-ever/521389/). Mosseri advierte no forzarlo: hacer contenido que la gente quiera mandar, no pedirlo.
+- **Estado del algoritmo en 2026:** sin cambios confirmados en el orden de señales a septiembre; la penalización por contenido no original se extendió a fotos y carruseles en abril; reels de prueba disponibles desde 1.000 seguidores. Fuente: [SocialPilot, 22-sep-2026](https://www.socialpilot.co/es/blog/instagram-reels-algorithm) (sus porcentajes no traen metodología).
+- **Originalidad:** Instagram define original lo que uno grabó o diseñó; subir trabajo ajeno con solo un borde, marca de agua o crédito no cuenta. Fuente: [Instagram Creators, 30-abr-2026](https://creators.instagram.com/blog/rewarding-original-creators-on-instagram). Para nosotros: repetir estructuras ganadoras con clips nuevos, no el mismo archivo.
+- **Búsqueda:** desde el 10-jul-2025 Google puede mostrar publicaciones públicas de cuentas profesionales; recomiendan primera línea del caption clara y con palabras que la gente busca. Fuente: [Metricool, 11-jul-2025](https://metricool.com/instagram-indexing-on-google/).
+- **Proveedores de matrimonio:** detrás de cámaras corto, eventos reales, reseñas, publicaciones en colaboración y «material viejo con contexto nuevo». Fuente: [WeddingPro, 2026](https://pros.weddingpro.com/blog/wedding-vendor-social-media/).
+- **Temporada en Chile:** 1.er trimestre 2026: febrero 7.725 matrimonios, enero 7.109, marzo 6.441; Maule +20,3 %. Fuente: Registro Civil e INE vía [Emol, 8-jul-2026](https://www.emol.com/noticias/Nacional/2026/07/08/1204974/matrimonio-cifras-chile-meses-regiones.html).
+- **Competencia en anuncios (Biblioteca de anuncios de Meta, 11-dic):** ~40 anuncios activos en Chile con «plataforma 360 eventos» (muchos junto a DJ) y pocos con «fotocabina» (rockit.fotocabina, ayaproduccion, Invítalo.cl como lista de proveedores). La biblioteca no muestra rendimiento: sirve para ver qué ofrecen, no qué funciona.
+- **Fuentes de photobooth en inglés** (Touchpix 2024, Photo Booth Supply 2020): consejos genéricos (publicar seguido, mostrar el servicio en uso, conectar con centros de eventos y fotógrafos). Nada que cambie lo que ya sabemos.
 
 ## Cuentas de referencia
 `@retorica_photobooths` (México; mediana ~21.000 vistas), `@cidsbright_photobooths`, `@clickeventos_talca`, `@vivafiesta360`. Referencias creativas, no afiliación; no usar su material.

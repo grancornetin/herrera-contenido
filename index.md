@@ -32,6 +32,7 @@ Empieza por [[CLAUDE]]. Dudas abiertas: [[preguntas-abiertas]] · Procedencia: [
 ## Contenido
 - [[formatos-y-cadencia]] — reels, carruseles, stories, horarios
 - [[lo-que-ha-funcionado]] — datos de rendimiento y patrones
+- [[plan-de-contenido-diario]] — sistema diario y calendario 14-dic a 10-ene (propuesta)
 - [[calendario-y-estado]] — semana 1 y esqueleto del mes
 - [[banco-de-ideas]] — ideas por servicio y por evento
 - [[plantillas-de-piezas]] — cómo se arma cada pieza

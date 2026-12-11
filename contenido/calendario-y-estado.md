@@ -5,6 +5,8 @@ fuentes: [calendario semana 1 v3 (aprobado 6-nov), CONTEXTO_CLAUDE_CODE §6-7, a
 ---
 # Calendario y estado del contenido
 
+> **Desde el 11-dic:** el calendario vigente (propuesta, pendiente de aprobación) está en [[plan-de-contenido-diario]]. Lo de abajo es historia de noviembre.
+
 ## Lo que ya existía antes de noviembre (no contradecirlo)
 - Carrusel de dudas frecuentes (21-oct), Pack Estrella (25-oct), guía de servicios por evento (27-oct), requisitos del lugar (29-oct), horas (3-nov) y Punto Foto vs Fotocabina (5-nov, carrusel 11:00).
 - Reel de lanzamiento del Punto Foto: jueves 22-oct, 18:30.
