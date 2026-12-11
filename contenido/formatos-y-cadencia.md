@@ -24,6 +24,7 @@ Mejores horas según Metricool (pocos datos, tendencia): 10:00 en días hábiles
 - Tomas que más usan los referentes: **la tira o foto impresa en la mano**, la impresora sacando la foto, el celular recibiendo la foto, el muro o álbum de fotos, grupos posando y riendo.
 - Portada: fotograma real limpio. El llamado «Escríbenos por WhatsApp» va en el caption.
 - **Publicación de reels [CONFIRMADO, 13-nov; reemplaza la del 12-nov]:** la **música va dentro del video** (disco/funk, cortes al ritmo) y el reel se programa en Metricool con **publicación automática** (el dueño no quiere que le avise para publicarlo a mano). Recordatorio de calidad para el dueño: en Instagram, «Subir con la máxima calidad» activado.
+- **[CONFIRMADO, 11-dic]** Cada video a **pantalla completa 9:16**, sin cuadrículas ni pantallas divididas, y con **transiciones suaves** (fundidos) en vez de cortes bruscos; siempre con música.
 - Formato 1080 × 1920. Los clips originales son verticales; los del celular en HDR se pasan a SDR **antes** de montar (si no, el render se atasca).
 
 **Carruseles**

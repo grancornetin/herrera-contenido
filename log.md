@@ -142,3 +142,9 @@ Fuente: el dueño, en el chat (11-dic), con una colección de prompts en PDF.
 - Regla 4 (reels sin voz) se puede cambiar si la pieza lo necesita.
 - El PDF completo (terceros) no se sube mientras el repo sea público.
 
+## [2026-12-11] cambio | Escala de servicios por invitados y estilo de los reels
+Fuente: el dueño, en el chat (11-dic).
+- **Escala nueva [CONFIRMADO]:** menos de 60 → 1 servicio; 60–90 → un dúo de experiencias; 90–120 → un dúo o Pack Estrella; más de 120 → Todo Incluido. Corregido en `packs/guia-por-tipo-de-evento.md`.
+- **Estilo [CONFIRMADO]:** los videos siempre a pantalla completa 9:16, sin cuadrículas ni pantallas divididas, con transiciones suaves (fundidos), para que no se pierdan detalles. Los reels siempre con música.
+- Reel del sábado 19 rehecho como v3 con esos cambios (`piezas/semana-04/borradores/`).
+

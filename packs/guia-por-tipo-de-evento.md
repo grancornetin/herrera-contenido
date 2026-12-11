@@ -8,8 +8,9 @@ fuentes: [actualización web 21-oct §6, 04_ATENCION_Y_VENTAS/01]
 Son **orientaciones de experiencia**, no reglas técnicas ni garantías. Los packs llevan Plataforma 360; la Aero360 es un servicio individual aparte y, desde el 10-dic, reemplazo de la 360 en las variantes del Pack Estrella [CONFIRMADO, dueño].
 
 ## Matrimonios
-Escala [CONFIRMADO, 12-nov]:
-- **Menos de 90 invitados:** 1 servicio.
+Escala [CONFIRMADO, 11-dic; reemplaza la del 12-nov, que ponía 1 servicio hasta 90]:
+- **Menos de 60 invitados:** 1 servicio.
+- **60 a 90:** un dúo de experiencias.
 - **90 a 120:** un dúo o **Pack Estrella** (lo ideal y lo que más se vende).
 - **Más de 120:** **Todo Incluido**.
 - Civil o íntimo (menos de 50): Selfie Mirror + Punto Foto o Fotocabina; **Eco de Amor es muy valioso**.
