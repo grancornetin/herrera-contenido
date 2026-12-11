@@ -29,4 +29,6 @@ En la matriz, 4 de 5 piezas con voz hablada rindieron mal: la tensión con este 
 ## Si se reactiva
 Elegir los frames reutilizables del banco 2, aprobar a la creadora oficial, probar video (tope acordado de US$3 por día) y la voz.
 
-Relacionado: [[reglas-de-oro]] · [[herramientas-y-skills]]
+**11-dic:** reglas de peinado, flujo Soul v2 → polera del staff con Nano Banana y escenarios en [[amelia-talking-head]].
+
+Relacionado: [[amelia-talking-head]] · [[reglas-de-oro]] · [[herramientas-y-skills]]

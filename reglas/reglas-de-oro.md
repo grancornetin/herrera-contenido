@@ -11,7 +11,7 @@ Son del dueño. Mandan sobre cualquier idea, tendencia o recomendación de una h
 1. **Solo clips y fotos REALES** de eventos de Herrera para mostrar servicios y eventos. Nada inventado, nada generado por IA como si fuera un evento. (La creadora digital es la única excepción, como presentadora: ver regla 5.) **Sin filtros SDR/HDR** que cambien los colores.
 2. **Sin testimonios inventados.** Un clip de otro pack no prueba que alguien contrató ese pack. No decir «matrimonio real» ni similares (sugiere que lo demás es falso).
 3. **Derechos de imagen [CONFIRMADO, 12-nov]:** cada persona que usa un servicio asume que su imagen puede usarse para difusión en redes, publicidad o recopilaciones de contenido. Todas las personas de los clips actuales dieron permiso. **Niños:** aunque haya permiso, usar tomas donde su cara no se reconozca bien [CONFIRMADO, 12-nov].
-4. Música **libre de derechos**, estilo fiesta 70–90 (tipo Earth, Wind & Fire). Si un audio trae derechos de autor, se reemplaza. Reels sin voz esta etapa (solo música).
+4. Música **libre de derechos**, estilo fiesta 70–90 (tipo Earth, Wind & Fire). Si un audio trae derechos de autor, se reemplaza. Reels sin voz esta etapa (solo música). **11-dic [CONFIRMADO, dueño]:** esta regla se puede cambiar si la pieza lo necesita; Amelia puede hablar a cámara con la voz de Pía (ver [[amelia-talking-head]]).
 5. Solo las **creadoras digitales** aparecen en cámara (no el dueño ni el equipo). Están **activas y disponibles** [CONFIRMADO, 12-nov]; falta definir en qué piezas se usan. Nunca como clienta, invitada ni testimonio; el contenido realista hecho con IA se marca como tal en Instagram. Ver [[creadora-digital]].
 
 ## Qué decir y qué no

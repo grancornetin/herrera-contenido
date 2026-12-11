@@ -135,3 +135,10 @@ Fuente: pedido del dueño en el chat (11-dic: «creación de contenido diario pa
 - Metricool: nada programado al 11-dic; sin competidores configurados.
 - Trabajo en la rama `claude/plan-contenido-diario-dic`; no se fusionó a `main` (queda para cuando el dueño lo apruebe).
 - (11-dic, más tarde) El dueño aprobó los reels de la semana A y cambió el sábado 19: un par de stories del evento si le da el tiempo, sin en vivo. Regla nueva del dueño: toda propuesta se trae completa al chat; el repo es solo respaldo.
+
+## [2026-12-11] cambio | Amelia como presentadora a cámara
+Fuente: el dueño, en el chat (11-dic), con una colección de prompts en PDF.
+- Nuevo `recursos/amelia-talking-head.md`: peinado fijo (liso, partidura al medio, mechones que enmarcan el rostro), flujo Soul v2 → polera del staff con Nano Banana, esqueleto de las instrucciones, instrucción base adaptada y escenarios para rotar.
+- Regla 4 (reels sin voz) se puede cambiar si la pieza lo necesita.
+- El PDF completo (terceros) no se sube mientras el repo sea público.
+

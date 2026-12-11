@@ -44,4 +44,5 @@ Empieza por [[CLAUDE]]. Dudas abiertas: [[preguntas-abiertas]] · Procedencia: [
 ## Recursos
 - [[mapa-de-medios]] — catálogo de fotos y videos reales
 - [[creadora-digital]] — creadoras y voz (activas)
+- [[amelia-talking-head]] — Amelia a cámara: peinado, flujo Higgsfield y escenarios
 - [[herramientas-y-skills]] — herramientas conectadas y skills útiles
