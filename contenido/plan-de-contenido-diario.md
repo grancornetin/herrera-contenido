@@ -63,6 +63,12 @@ Tema: **fin de año de empresas + empezar la temporada de matrimonios de verano.
 | sáb 19 | 20:30 | **Reel · Guía «¿Cuántos servicios según tus invitados?»** | Una línea fija: «Menos de 90, 90 a 120 o más de 120 invitados: esto te recomendamos». Cortes de cada servicio; detalle en el caption | Matrimonios | M15, M22, M24, M36 |
 | dom 20 | 10:00 | Stories (2) | Reseñas + recordatorio de destacadas «Packs» y «Reservar» | Seguidores | Stories de reseñas |
 
+### Cambios del 11-dic (dueño)
+- **Viernes 11:** el dueño sube él mismo un reel del ranking con Amelia (sale del miércoles 16).
+- **Lunes 14, 20:30:** reel «¿Cuántos servicios necesita tu matri?» (guía por invitados, v6 aprobada). **PROGRAMADO en Metricool** (publicación automática, id 463838183), video en `herrera-piezas` rama `semana-04`.
+- **Miércoles 16 y viernes 18:** reels de empresas («3 infaltables para la fiesta de tu empresa» y «Así se vive» de fin de año); esperan clips de eventos de diciembre.
+- **Sábado 19:** libre; se propone otra pieza antes, para aprobar.
+
 **Reel de prueba de la semana:** el gancho alternativo del sábado («Si tienes más de 120 invitados, mira esto») como reel de prueba el jueves 17 a las 20:30.
 
 **Caption tipo** (ajustar por pieza): primera línea con lo que la persona buscaría («Fotocabina para la fiesta de fin de año de tu empresa en Talca»), 2–3 líneas con el beneficio, una sola petición «Escríbenos por WhatsApp y cuéntanos tu tipo de evento, la fecha y la comuna», 3 hashtags (#fotocabina #talca + uno del evento). Desde julio de 2025 Google puede mostrar publicaciones de cuentas profesionales: palabras de búsqueda naturales en la primera línea ayudan.
