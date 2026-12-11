@@ -1,15 +1,15 @@
-# Reel sáb 19-dic · «¿Cuántos servicios necesita tu matri?» · v3 BORRADOR (11-dic)
-22,6 s · 1080 × 1920 · música disco-funk dentro del video · cada clip a **pantalla completa 9:16**, uno tras otro con **fundidos suaves** (0,3 s entre clips, 0,4 s entre tramos), cortes en el golpe de la música. Generador: `herramientas/reels/guia_invitados.py`.
-Cambios del dueño (11-dic): nada de cuadrículas ni pantallas divididas; transiciones suaves; rangos de invitados nuevos.
-| Tramo | Clips reales (pantalla completa) | Texto |
-|---|---|---|
-| Gancho | M40 invitada con ramo en la 360 | MATRIMONIOS · ¿Cuántos servicios necesita tu matri? · «Depende de tus invitados» |
-| Menos de 60 | M13 novios en la cabina | Con un servicio basta · Fotocabina, Punto Foto o Plataforma 360 |
-| De 60 a 90 | M19 cabina → M24 360 | Un dúo de experiencias |
-| De 90 a 120 | M39 cabina → M27 360 → M35 espejo de Karen y Franco | Un dúo o el Pack Estrella · Fotocabina, Plataforma 360 y Selfie Mirror |
-| Más de 120 | M12 cabina → M24 360 → M35 espejo → M09 Eco de Amor | Todo Incluido · Fotos, videos, selfies y mensajes de voz |
-| Cierre | M35 desenfocado | Cuéntanos cuántos invitados tienes · «Escríbenos por WhatsApp» |
-Evitados: M36 (nombre de otra pareja en el vinilo), M22 (marca de agua de CapCut), M15 y M21 (gente de espalda).
+# Reel sáb 19-dic · «¿Cuántos servicios necesita tu matri?» · v4 BORRADOR (11-dic)
+29,3 s · 1080 × 1920 · música disco-funk dentro del video · cada clip a pantalla completa 9:16. Generador: `herramientas/reels/guia_invitados.py`.
+Cambios del dueño sobre la v3 (11-dic): los tramos pasaban muy rápido y el cambio era sutil → **contador grande de invitados** que sube en cada tramo (0→60, 60→90, 90→120, 120+) con un golpe al llegar, tramos más largos, **deslizamiento suave** entre tramos y fundido entre clips; **ningún clip repetido** y más variedad de la 360 (la v3 repetía a la chica de negro bailando).
+| Tramo | Contador | Clips (cada uno una sola vez) | Texto |
+|---|---|---|---|
+| Gancho | — | M40 invitada con ramo en la 360 | ¿Cuántos servicios necesita tu matri? |
+| 1 | MENOS DE 0→60 | M13 cabina novios · M30 Punto Foto cumpleaños · M10 cabina amigas | Con un servicio basta |
+| 2 | DE 60 A 60→90 | M19 cabina grupo · M26 360 pareja · M16 cabina grupo | Un dúo de experiencias |
+| 3 | DE 90 A 90→120 | M39 cabina grupo · M24 360 · M35 espejo de Karen y Franco | Un dúo o el Pack Estrella |
+| 4 | MÁS DE 120+ | M12 cabina · M23 360 novios · M32 foto del espejo · M08 Eco de Amor | Todo Incluido |
+| Cierre | — | M14 tótem desenfocado | Cuéntanos cuántos invitados tienes · Escríbenos por WhatsApp |
+Evitados: M36, M33, M34 (nombres de otras parejas en el vinilo), M22 (marca de agua de CapCut), M15 y M21 (gente de espalda), M25 (sale el equipo), M37 (misma escena que M13).
 
 ## Caption propuesto
 ¿Cuántos servicios necesita tu matrimonio? Depende de tus invitados.

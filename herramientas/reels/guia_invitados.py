@@ -51,16 +51,31 @@ def capa(textos, pill=None, y0=820, y1=1140, a=215, lineas=None):
     return im
 
 
-XF = 0.4    # fundido entre tramos
+
+XF = 0.5    # transición entre tramos (deslizamiento suave)
 XS = 0.3    # fundido entre clips dentro de un tramo
+C['m12'] = 'fotocabina/m12-fotocabina-sesion-en-camara-rapida.mp4'
+C['m10'] = 'fotocabina/m10-extracto-sesion-fotocabina.mp4'
+C['m16'] = 'fotocabina/m16-fotocabina-vista-interna.mp4'
+C['m30'] = 'punto-foto/m30-puntofoto-sesion-grupal.mp4'
+C['m26'] = 'plataforma-360/m26-plataforma-360-pov-final-2.mp4'
+C['m23'] = 'plataforma-360/m23-plataforma-360-novios.mp4'
+C['m08'] = 'eco-de-amor/m08-eco-de-amor-clese-view-de-grabado.mp4'
+C['m14'] = 'fotocabina/m14-fotocabina-solo-totem.mp4'
+C['m32'] = 'selfie-mirror/m32-selfie-mirror-foto-de-uso.jpg'
 
 def clip(c, ini, dur, out, blur=False):
-    subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-ss', str(ini), '-t', str(dur), '-i', M + C[c],
+    src = M + C[c]
+    if src.endswith('.jpg'):
+        n = int(round(dur * 30)) + 2
+        vf = (f'scale=2160:-2,crop=2160:3840,zoompan=z=\'1+0.0012*on\':x=\'iw/2-(iw/zoom/2)\':y=\'ih/2-(ih/zoom/2)\':d={n}:s={W}x{H}:fps=30,setsar=1,format=yuv420p')
+        subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-i', src, '-vf', vf, '-frames:v', str(n), '-t', f'{dur:.3f}',
+                        '-c:v', 'libx264', '-crf', '18', '-r', '30', out], check=True); return
+    subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-ss', str(ini), '-t', str(dur), '-i', src,
                     '-vf', f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30,setsar=1' + (',boxblur=24:3' if blur else '') + ',format=yuv420p',
                     '-an', '-c:v', 'libx264', '-crf', '18', '-r', '30', out], check=True)
 
-def fundir(archivos, durs, xf, out):
-    """Une clips con fundido: cada clip dura durs[i] + xf (salvo el último) para que el corte caiga en el golpe."""
+def unir(archivos, durs, xf, out, trans='fade'):
     if len(archivos) == 1:
         os.replace(archivos[0], out); return
     inp = []
@@ -68,51 +83,76 @@ def fundir(archivos, durs, xf, out):
     fc = []; t = 0.0; prev = '0:v'
     for i in range(1, len(archivos)):
         t += durs[i - 1]
-        fc.append(f'[{prev}][{i}:v]xfade=transition=fade:duration={xf}:offset={t:.3f}[x{i}]'); prev = f'x{i}'
+        fc.append(f'[{prev}][{i}:v]xfade=transition={trans}:duration={xf}:offset={t:.3f}[x{i}]'); prev = f'x{i}'
     subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', *inp, '-filter_complex', ';'.join(fc), '-map', f'[{prev}]',
                     '-c:v', 'libx264', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', '30', out], check=True)
 
-def tramo(n, clips, png, extra_final, blur=False):
-    """clips: [(clave, inicio, golpes)] a pantalla completa, uno tras otro con fundido; texto fijo encima."""
+def contador(n, etiqueta, a, b, mas=False, frames=36):
+    """Secuencia PNG: número grande que sube de a a b (0,8 s) y da un golpe al llegar."""
+    d = f'cont{n}'; os.makedirs(d, exist_ok=True)
+    for i in range(frames):
+        t = i / 30.0
+        k = min(1.0, t / 0.8); e = 1 - (1 - k) ** 3
+        v = int(round(a + (b - a) * e))
+        pop = 1.0 + (0.14 * max(0.0, 1 - abs(t - 0.9) / 0.12) if t >= 0.78 else 0.0)
+        im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
+        txt = f'{v}' + ('+' if mas and t >= 0.8 else '')
+        f = sora(int(210 * pop))
+        sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(sh)
+        sd.text((X, 1070), txt, font=f, fill=(0, 0, 0, 160), anchor='ls')
+        im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(12))); dr = ImageDraw.Draw(im)
+        dr.text((X, 1070), txt, font=f, fill=CH + (255,), anchor='ls')
+        lab = mont(34); dr.text((X + 6, 850), etiqueta, font=lab, fill=WHITE + (255,), anchor='ls')
+        wn = dr.textlength(txt, font=f)
+        dr.text((X + wn + 24, 1060), 'invitados', font=mont(40), fill=WHITE + (255,), anchor='ls')
+        im.save(f'{d}/{i:03d}.png')
+    return d
+
+def tramo(n, clips, png, extra_final, cont=None, blur=False):
     durs = [g * BEAT for _, _, g in clips]
     partes = []
     for i, (c, ini, g) in enumerate(clips):
         d = durs[i] + (XS if i < len(clips) - 1 else 0) + extra_final * (i == len(clips) - 1)
         p = f't{n}_{i}.mp4'; clip(c, ini, d, p, blur); partes.append(p)
-    fundir(partes, durs, XS, f't{n}_base.mp4')
+    unir(partes, durs, XS, f't{n}_base.mp4')
     total = sum(durs) + extra_final
-    subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-i', f't{n}_base.mp4', '-loop', '1', '-t', f'{total:.3f}', '-i', png,
-                    '-filter_complex', '[0:v][1:v]overlay=0:0:format=auto,format=yuv420p[o]', '-map', '[o]', '-t', f'{total:.3f}',
+    off = XF * 0.6
+    inp = ['-i', f't{n}_base.mp4', '-loop', '1', '-t', f'{total:.3f}', '-i', png]
+    if cont:
+        inp += ['-itsoffset', f'{off:.2f}', '-framerate', '30', '-i', f'{cont}/%03d.png']
+        fc = '[0:v][1:v]overlay=0:0:format=auto[a];[a][2:v]overlay=0:0:format=auto:eof_action=repeat,format=yuv420p[o]'
+    else:
+        fc = '[0:v][1:v]overlay=0:0:format=auto,format=yuv420p[o]'
+    subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', *inp, '-filter_complex', fc, '-map', '[o]', '-t', f'{total:.3f}',
                     '-an', '-c:v', 'libx264', '-crf', '18', '-r', '30', f'tramo{n}.mp4'], check=True)
     return f'tramo{n}.mp4', sum(durs)
 
-T60_90 = os.environ.get('T60_90', 'Un dúo de experiencias')
+def titulo(lineas, sub=None):
+    t = [(X, 1170 + 92 * i, l, sora(80), WHITE) for i, l in enumerate(lineas)]
+    if sub: t.append((X, 1170 + 92 * len(lineas) - 20, sub, mont(30), WHITE))
+    return t
+
 plan = [
+    # (textos, kwargs capa, clips [(clave, inicio, golpes)], contador)
     ([(X, 1050, 'MATRIMONIOS', mont(30), CH), (X, 1160, '¿Cuántos servicios', sora(88), WHITE), (X, 1258, 'necesita tu matri?', sora(88), WHITE)],
-     dict(pill=('Depende de tus invitados', 1310)), [('m40', 0.0, 6)]),
-    ([(X, 1050, 'MENOS DE 60 INVITADOS', mont(30), CH), (X, 1160, 'Con un servicio', sora(88), WHITE), (X, 1258, 'basta', sora(88), WHITE),
-      (X, 1330, 'Fotocabina, Punto Foto o Plataforma 360', mont(30), WHITE)], {}, [('m13', 1.5, 6)]),
-    ([(X, 1050, 'DE 60 A 90 INVITADOS', mont(30), CH), (X, 1160, T60_90.split(' de ')[0] if ' de ' in T60_90 else T60_90, sora(88), WHITE),
-      (X, 1258, ('de ' + T60_90.split(' de ', 1)[1]) if ' de ' in T60_90 else '', sora(88), WHITE)], {}, [('m19', 1.0, 3), ('m24', 4.0, 3)]),
-    ([(X, 1050, 'DE 90 A 120 INVITADOS', mont(30), CH), (X, 1160, 'Un dúo o el', sora(88), WHITE), (X, 1258, 'Pack Estrella', sora(88), WHITE),
-      (X, 1330, 'Fotocabina, Plataforma 360 y Selfie Mirror', mont(30), WHITE)], {}, [('m39', 6.0, 3), ('m27', 2.0, 3), ('m35', 1.0, 3)]),
-    ([(X, 1050, 'MÁS DE 120 INVITADOS', mont(30), CH), (X, 1160, 'Todo Incluido', sora(88), WHITE),
-      (X, 1232, 'Fotos, videos, selfies y mensajes de voz', mont(30), WHITE)], {}, [('m12', 2.4, 3), ('m24', 6.5, 3), ('m35', 4.0, 3), ('m09', 2.0, 3)]),
+     dict(pill=('Depende de tus invitados', 1310)), [('m40', 0.0, 6)], None),
+    (titulo(['Con un servicio basta'], 'Fotocabina, Punto Foto o Plataforma 360'), dict(y0=640, y1=980), [('m13', 1.5, 5), ('m30', 3.0, 3), ('m10', 2.0, 3)], ('MENOS DE', 0, 60, False)),
+    (titulo(['Un dúo de experiencias'], 'Por ejemplo, fotos impresas y video 360'), dict(y0=640, y1=980), [('m19', 1.0, 5), ('m26', 1.0, 3), ('m16', 0.2, 3)], ('DE 60 A', 60, 90, False)),
+    (titulo(['Un dúo o el Pack Estrella'], 'Fotocabina, Plataforma 360 y Selfie Mirror'), dict(y0=640, y1=980), [('m39', 6.0, 5), ('m24', 3.5, 3), ('m35', 1.0, 3)], ('DE 90 A', 90, 120, False)),
+    (titulo(['Todo Incluido'], 'Fotos, videos, selfies y mensajes de voz'), dict(y0=640, y1=980), [('m12', 1.6, 5), ('m23', 2.0, 3), ('m32', 0, 3), ('m08', 2.5, 3)], ('MÁS DE', 120, 120, True)),
     ([(X, 1180, 'Cuéntanos cuántos', sora(80), WHITE), (X, 1270, 'invitados tienes', sora(80), WHITE)],
-     dict(pill=('Escríbenos por WhatsApp', 1330)), [('m35', 1.0, 8)]),
+     dict(pill=('Escríbenos por WhatsApp', 1330)), [('m14', 0.5, 8)], None),
 ]
-C['m12'] = 'fotocabina/m12-fotocabina-sesion-en-camara-rapida.mp4'
-C['m21'] = 'selfie-mirror/m21-novios-frente-al-selfie-mirror.mp4'
 secs, durs = [], []
-for n, (textos, kw, clips) in enumerate(plan, 1):
-    textos = [t for t in textos if t[2]]
-    capa(textos, **kw).save(f'c{n}.png')
+for n, (textos, kw, clips, cont) in enumerate(plan, 1):
+    capa([t for t in textos if t[2]], **kw).save(f'c{n}.png')
     ultimo = n == len(plan)
-    a, d = tramo(n, clips, f'c{n}.png', 0 if ultimo else XF, blur=ultimo)
+    cd = contador(n, *cont) if cont else None
+    a, d = tramo(n, clips, f'c{n}.png', 0 if ultimo else XF, cont=cd, blur=ultimo)
     secs.append(a); durs.append(d)
-fundir(secs, durs, XF, 'mudo.mp4')
+unir(secs, durs, XF, 'mudo.mp4', trans='smoothleft')
 dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', 'mudo.mp4'], capture_output=True, text=True).stdout)
 subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-i', 'mudo.mp4', '-i', MUSICA, '-filter_complex',
-                f'[1:a]atrim=0:{dur},afade=t=out:st={dur - 1.0}:d=1.0[a]', '-map', '0:v', '-map', '[a]', '-c:v', 'copy',
-                '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', os.environ.get('SALIDA', 'reel-guia-invitados-v3.mp4')], check=True)
+                f'[1:a]atrim=0:{dur},afade=t=out:st={dur - 1.2}:d=1.2[a]', '-map', '0:v', '-map', '[a]', '-c:v', 'copy',
+                '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', 'reel-guia-invitados-v4.mp4'], check=True)
 print('duración', dur)
