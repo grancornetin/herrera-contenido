@@ -134,3 +134,4 @@ Fuente: pedido del dueño en el chat (11-dic: «creación de contenido diario pa
 - Propuesta de horario: reels a las 20:30 a prueba por 2 semanas (Metricool marca pico 20:00–22:00). Pendiente de decisión del dueño.
 - Metricool: nada programado al 11-dic; sin competidores configurados.
 - Trabajo en la rama `claude/plan-contenido-diario-dic`; no se fusionó a `main` (queda para cuando el dueño lo apruebe).
+- (11-dic, más tarde) El dueño aprobó los reels de la semana A y cambió el sábado 19: un par de stories del evento si le da el tiempo, sin en vivo. Regla nueva del dueño: toda propuesta se trae completa al chat; el repo es solo respaldo.

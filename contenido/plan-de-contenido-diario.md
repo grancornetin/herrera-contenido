@@ -1,7 +1,7 @@
 ---
 tipo: contenido
 actualizado: 2026-12-11
-estado: PROPUESTA [PENDIENTE de aprobación del dueño]
+estado: SEMANA A APROBADA (11-dic) con un cambio: sábado 19 sin en vivo; semanas B–D en esqueleto
 fuentes: [Metricool @herrera.producciones (reels sep–dic, mejores horas 14–20 dic, consultado 11-dic), lo-que-ha-funcionado.md, log.md hasta el 10-dic, investigación web del 11-dic (ver «Investigación del nicho» en lo-que-ha-funcionado.md)]
 ---
 # Plan de contenido diario y calendario · 14 dic 2026 a 10 ene 2027
@@ -45,7 +45,7 @@ Sin precios en el feed (regla 12). Sin urgencia ni «quedan pocas fechas» (regl
 
 ---
 
-## Semana A · lunes 14 a domingo 20 de diciembre · PARA APROBAR
+## Semana A · lunes 14 a domingo 20 de diciembre · APROBADA el 11-dic (reels de acuerdo; sábado sin en vivo)
 Tema: **fin de año de empresas + empezar la temporada de matrimonios de verano.**
 
 | Día | Hora | Formato | Pieza | Para quién | Material real |
@@ -59,7 +59,7 @@ Tema: **fin de año de empresas + empezar la temporada de matrimonios de verano.
 | jue 17 | 12:00 | **Carrusel · Reserva tu fecha** | «¿Te casas en 2027? Así se reserva tu fecha con nosotros»: 1) cuéntanos fecha, comuna e invitados 2) te ayudamos a elegir 3) abono que se descuenta del total 4) el saldo, 48 h antes. Sin montos | Matrimonios | Fotos reales; primero vista de las 8 láminas |
 | vie 18 | 10:00 | Stories (2) | Clip Aero360 al aire libre + encuesta «¿Tu evento es adentro o afuera?» | Seguidores | M01, M02 |
 | vie 18 | 20:30 | **Reel · 3 infaltables para la fiesta de tu empresa** | Estructura del G7 ganador con clips nuevos: Fotocabina (tira en la mano), Aero360 (grupo grande), Selfie Mirror. Sin voz o con Pía (a decidir) | Empresas | Evento 13-nov + M02 + M36 |
-| sáb 19 | 10:00 | Stories (1–3) | **En vivo** desde el evento del día, si hay (montaje sin caras del equipo, invitados usando el servicio) | Todos | Lo que se grabe ese día (`recursos/lista-de-tomas.md`) |
+| sáb 19 | durante el evento | Stories (1–2) | Un par de stories del evento del día **si al dueño le da el tiempo** (sin en vivo, decisión del dueño 11-dic); si no, nada | Todos | Lo que se grabe ese día (`recursos/lista-de-tomas.md`) |
 | sáb 19 | 20:30 | **Reel · Guía «¿Cuántos servicios según tus invitados?»** | Una línea fija: «Menos de 90, 90 a 120 o más de 120 invitados: esto te recomendamos». Cortes de cada servicio; detalle en el caption | Matrimonios | M15, M22, M24, M36 |
 | dom 20 | 10:00 | Stories (2) | Reseñas + recordatorio de destacadas «Packs» y «Reservar» | Seguidores | Stories de reseñas |
 
