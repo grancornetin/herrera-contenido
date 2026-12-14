@@ -153,3 +153,4 @@ Fuente: el dueño, en el chat («prográmalo para el lunes. A las 20:30»).
 - Reel v6 aprobado y subido a `herrera-piezas` (rama `semana-04`, `semana-04/reel-guia-invitados.mp4`; no se tocó `main`). Programado en Metricool para el **lun 14-dic a las 20:30**, publicación automática, Instagram Reel, portada en 1,2 s, sin etiqueta de IA (clips reales). Caption el de `piezas/semana-04/borradores/reel-guia-invitados.md`.
 - El dueño sube hoy (vie 11) un reel del ranking con Amelia hecho por él.
 
+- 2026-12-14: reel de empresas v1 (clips del evento de empresa del dueño), generador herramientas/reels/empresas_fin_de_ano.py; espera aprobación.
