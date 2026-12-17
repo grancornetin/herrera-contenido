@@ -115,3 +115,9 @@ Si un tipo de pieza queda dos semanas bajo la meta de los 3 segundos, se cambia 
 De `recursos/lista-de-tomas.md`, lo que más se necesita para este plan: la tira saliendo de la impresora, la tira en la mano con la cara detrás, la reacción del grupo mirando sus fotos, Aero360 con un grupo grande al aire libre, y Eco de Amor con alguien dejando un mensaje (sin que se escuche el mensaje).
 
 Relacionado: [[calendario-y-estado]] · [[formatos-y-cadencia]] · [[lo-que-ha-funcionado]] · [[banco-de-ideas]] · [[reglas-de-oro]]
+
+### Cambios del 17-dic (propuesta, falta el sí del dueño)
+- El miércoles 16 pasó sin publicar: el reel de empresas v1 espera los cambios o el visto bueno del dueño. Propuesta: viernes 18 a las 20:30.
+- La guía por invitados ya salió el lunes 14, así que el sábado 19 queda libre.
+- «3 infaltables para la fiesta de tu empresa» pasa a la semana de Navidad; faltan clips de Aero360 y Selfie Mirror de eventos de empresa.
+- Semana del 21 al 27 (propuesta): lun 22 «3 infaltables» si llegan los clips (si no, el carrusel «Reserva tu fecha 2027»); jue 24 solo una story de saludo de Navidad; sáb 26 el ranking con Amelia si está listo.
