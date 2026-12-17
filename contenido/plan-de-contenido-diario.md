@@ -120,4 +120,4 @@ Relacionado: [[calendario-y-estado]] · [[formatos-y-cadencia]] · [[lo-que-ha-f
 - El miércoles 16 pasó sin publicar: el reel de empresas v1 espera los cambios o el visto bueno del dueño. Propuesta: viernes 18 a las 20:30.
 - La guía por invitados ya salió el lunes 14, así que el sábado 19 queda libre.
 - «3 infaltables para la fiesta de tu empresa» pasa a la semana de Navidad; faltan clips de Aero360 y Selfie Mirror de eventos de empresa.
-- Semana del 21 al 27 (propuesta): lun 22 «3 infaltables» si llegan los clips (si no, el carrusel «Reserva tu fecha 2027»); jue 24 solo una story de saludo de Navidad; sáb 26 el ranking con Amelia si está listo.
+- Semana del 21 al 27 (propuesta): lun 21 «3 infaltables» si llegan los clips (si no, el carrusel «Reserva tu fecha 2027»); jue 24 solo una story de saludo de Navidad; sáb 26 el ranking con Amelia si está listo.
