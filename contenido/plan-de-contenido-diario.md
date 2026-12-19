@@ -121,3 +121,7 @@ Relacionado: [[calendario-y-estado]] · [[formatos-y-cadencia]] · [[lo-que-ha-f
 - La guía por invitados ya salió el lunes 14, así que el sábado 19 queda libre.
 - «3 infaltables para la fiesta de tu empresa» pasa a la semana de Navidad; faltan clips de Aero360 y Selfie Mirror de eventos de empresa.
 - Semana del 21 al 27 (propuesta): lun 21 «3 infaltables» si llegan los clips (si no, el carrusel «Reserva tu fecha 2027»); jue 24 solo una story de saludo de Navidad; sáb 26 el ranking con Amelia si está listo.
+
+### Cambios del 19-dic (propuesta, falta el sí del dueño)
+- El viernes 18 pasó sin publicar y Metricool no tiene nada programado hasta el 5 de enero.
+- Semana de Navidad: lun 21 20:30 reel de empresas v1 (si el cliente autorizó salir) o el carrusel «Reserva tu fecha 2027» (si no); jue 24 una story de saludo; sáb 26 el ranking con Amelia si está listo.
