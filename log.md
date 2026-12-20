@@ -156,3 +156,4 @@ Fuente: el dueño, en el chat («prográmalo para el lunes. A las 20:30»).
 - 2026-12-14: reel de empresas v1 (clips del evento de empresa del dueño), generador herramientas/reels/empresas_fin_de_ano.py; espera aprobación.
 - 2026-12-17: fechas movidas (mié 16 pasó sin reel); propuesta para viernes 18 y semana de Navidad.
 - 2026-12-19: viernes 18 pasó sin reel; propuesta única para la semana de Navidad.
+- 2026-12-20: borrador del carrusel «Reserva tu fecha 2027» (respaldo del lunes 21).
