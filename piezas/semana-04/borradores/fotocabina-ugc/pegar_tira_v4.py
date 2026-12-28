@@ -4,11 +4,11 @@ from PIL import Image, ImageDraw, ImageFilter, ImageChops
 
 D = 'piezas/semana-04/borradores/fotocabina-ugc'
 tira = runpy.run_path(f'{D}/armar_tira.py')['a']
-base = Image.open(f'{D}/amelia-foto-a-v3-base.jpg').convert('RGB')
+base = Image.open(f'{D}/amelia-foto-a-v4-base.jpg').convert('RGB')
 k = base.width / 864   # coordenadas medidas sobre una vista de 864 px de ancho
 
 def P(pts): return [(x * k, y * k) for x, y in pts]
-def Z(pts): return P([(670 + x / 6, 550 + y / 6) for x, y in pts])
+def Z(pts): return P([(530 + x / 3, 500 + y / 3) for x, y in pts])   # medidas sobre el acercamiento
 
 def coefs(dst, src):
     M = []
@@ -22,30 +22,27 @@ def coefs(dst, src):
     return [M[i][8] / M[i][i] for i in range(8)]
 
 # logo de la polera: se borra el mal escrito y se pegan SOLO las letras y el dibujo de la primera foto A
-def claro(im, corte):  # pixeles del logo (mucho más claros que la polera negra)
+def claro(im, corte):
     return im.convert('L').point(lambda v: 255 if v > corte else 0)
-caja = (1005, 1535, 1150, 1680)
+caja = (1009, 1549, 1154, 1694)
 zona = base.crop(caja)
-tela = sorted(zona.getdata(), key=sum)[len(zona.getdata()) // 3]
-zona.paste(Image.new('RGB', zona.size, tela), (0, 0), claro(zona, 62).filter(ImageFilter.MaxFilter(11)).filter(ImageFilter.GaussianBlur(2)))
+tela = sorted(zona.getdata(), key=sum)[zona.width * zona.height // 3]
+zona.paste(Image.new('RGB', zona.size, tela), (0, 0), claro(zona, 62).filter(ImageFilter.MaxFilter(13)).filter(ImageFilter.GaussianBlur(2)))
 base.paste(zona, caja[:2])
 lg = Image.open(f'{D}/amelia-foto-a.jpg').convert('RGB').crop((995, 1512, 1140, 1650))
-m = claro(lg, 55).filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(0.8))
-base.paste(lg, (1005, 1545), m)
+base.paste(lg, (1009, 1559), claro(lg, 55).filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(0.8)))
 
 # tira original, con el tono de la luz de la pieza
-s = ImageChops.multiply(tira, Image.new('RGB', tira.size, (234, 224, 224)))
-quad = P([(700.3, 573.3), (794, 572.4), (779.3, 836), (690.2, 833.5)])
+s = ImageChops.multiply(tira, Image.new('RGB', tira.size, (236, 228, 228)))
+quad = Z([(560, 316), (805, 309), (771, 998), (531, 992)])
 w, h = s.size
 warp = s.transform(base.size, Image.PERSPECTIVE, coefs(quad, [(0, 0), (w, 0), (w, h), (0, h)]),
-                   Image.BICUBIC, fillcolor=(234, 224, 224)).filter(ImageFilter.GaussianBlur(0.7))
+                   Image.BICUBIC, fillcolor=(236, 228, 228)).filter(ImageFilter.GaussianBlur(0.7))
 mask = Image.new('L', base.size, 0)
 d = ImageDraw.Draw(mask)
 d.polygon(quad, fill=255)
-for dedo in ([(678,845),(712,808),(800,843),(960,930),(960,1000),(800,965),(722,935),(688,892)],
-             [(603,1085),(640,1050),(720,1033),(820,1018),(960,1010),(960,1150),(720,1160),(642,1150),(618,1118)]):
+for dedo in ([(774,604), (790,582), (832,590), (900,636), (950,692), (880,692), (826,662), (788,634)],
+             [(738,722), (750,703), (775,694), (850,680), (990,676), (990,742), (850,742), (790,752), (748,744)]):
     d.polygon(Z(dedo), fill=0)
 base.paste(warp, (0, 0), mask.filter(ImageFilter.GaussianBlur(0.8)))
 base.save(f'{D}/amelia-foto-a-final.jpg', quality=95, subsampling=0)
-base.resize((864, 1548)).save('/tmp/claude-0/s/905785417051/scratchpad/full3.jpg')
-base.crop((int(530*k), int(550*k), int(860*k), int(960*k))).resize((990, 1230)).save('/tmp/claude-0/s/905785417051/scratchpad/det3.jpg')
