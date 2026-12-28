@@ -134,3 +134,4 @@ Fuente: el dueño, en el chat (10-dic).
 - 28-dic: generadas 2 fotos de Amelia con la tira (Nano Banana Pro, unos 4 créditos). Foto A con la tira original pegada encima (`amelia-foto-a-final.jpg`), por elegir. Clip de prueba en Muse aún no generado.
 - 28-dic: el dueño prefiere la foto A y pidió la tira a tamaño real (5 × 15 cm). Corregida en `amelia-foto-a-final.jpg` (`pegar_tira_v3.py`); basta con que el logo se vea. Regla para lo que sigue: la tira debe ser más corta que la cara.
 - 28-dic: el dueño pidió la tira un poco más chica; reducida 15 % (`pegar_tira_v4.py`, `amelia-foto-a-final.jpg`).
+- 28-dic: el dueño avisó que la cara de Amelia en la foto A no se parecía. Causa: se usó como referencia una foto ya generada (la del auto). Se rehizo la base con su Soul en Soul V2 (`amelia-soul-opciones.jpg`); la tira y el logo se agregan después con un modelo de edición.

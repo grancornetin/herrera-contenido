@@ -18,6 +18,7 @@ Una modelo **propia y generada con IA** (no es una persona real). Nunca se prese
 - Uniforme: polera negra de staff con logo pequeño al frente, **dentro de los jeans**; zapatillas de lona negra si se ven los pies.
 - En Fotocabina respetar el tamaño amplio, la ubicación del tótem y los dos accesos de la cabina. En el tótem Punto Foto solo debe verse el lente, sin proporciones achatadas. **No inventar equipos distintos** (usar los renders reales).
 - Método que funcionó (Higgsfield): Soul v2 con la cara entrenada genera la escena; Nano Banana solo agrega el logo y limpia la interfaz. No escribir «Amelia» en la instrucción. Formato 3:4 (en 9:16 dibuja interfaz de historias). Cada generación gasta créditos reales: una o dos muestras y avisar el costo.
+- **La cara sale siempre del Soul de Amelia (Soul V2), nunca de una foto ya generada** (la cara se va deformando). Primero se aprueba la cara, después se edita (tira, logo). (28-dic, pedido del dueño)
 
 ## Flujo de anuncio UGC acordado (si se reactiva)
 Creadora a cámara → menciona un servicio → **clips reales de ese servicio** con la voz en off continuando → creadora caminando/cambiando de encuadre → siguiente servicio y sus clips → … → cierre con CTA. Servicios del relato: Fotocabina, Plataforma 360 y Selfie Mirror.
