@@ -158,3 +158,4 @@ Fuente: el dueño, en el chat («prográmalo para el lunes. A las 20:30»).
 - 2026-12-19: viernes 18 pasó sin reel; propuesta única para la semana de Navidad.
 - 2026-12-20: borrador del carrusel «Reserva tu fecha 2027» (respaldo del lunes 21).
 - 2026-12-21: carrusel «Reserva tu fecha 2027» programado lun 21 20:30 (Metricool); story de Navidad del jue 24 hecha, espera aprobación.
+- 2026-12-28: estructura del reel del cumple de 65 con Plataforma 360 (espera clips y permiso).
