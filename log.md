@@ -139,3 +139,5 @@ Fuente: el dueño, en el chat (10-dic).
 - 28-dic: el dueño eligió la foto 4. Clip de prueba en Muse (`prueba-muse-10s.mp4`, 10 créditos): cara y frase correctas; la frase chica de la tira sale mal escrita al acercarla. Pendiente que el dueño lo vea y apruebe.
 
 - 2026-12-28: UGC Fotocabina, prueba 2 (pedido del dueño: tira más angosta, voz con entusiasmo y sin pausas largas). Foto final `amelia-op4-angosta.jpg` (tira 1 a 3, sin la frase chica; se arma con `armar_final.py`), voz de Pía `voz-pia-gancho.mp3` (`[excited]`, atempo 1.12) y clip `prueba-muse-v2.mp4` (Muse, 8 s). Transcripción: texto exacto, voz de 0,06 a 7,68 s. Gasto: 10 créditos Higgsfield (quedan 440,29). **Pendiente de aprobación.**
+
+- 2026-12-28: UGC Fotocabina: el dueño rechazó el gancho anterior y aprobó un guion nuevo que abre con «Esta es tu señal para poner una Fotocabina en tu evento» (ver `guion.md`). Grabadas dos tomas completas de Pía (442 créditos ElevenLabs), pendientes de que elija.

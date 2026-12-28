@@ -1,16 +1,18 @@
 # Fotocabina · UGC con Amelia (mezcla) · 28-dic-2026
 
-Estado: estructura y guion APROBADOS por el dueño (28-dic). Tira BLANCA APROBADA (28-dic); se usa solo digital, sin imprimir. Nada generado en Higgsfield ni ElevenLabs.
+Estado: estructura APROBADA por el dueño (28-dic); guion nuevo más abajo. Tira BLANCA APROBADA (28-dic); se usa solo digital, sin imprimir.
 
-Formato: unos 30 s, 9:16. Naturalidad de UGC (celular en mano, algo a medio hacer) con clips reales de la cabina al medio. Amelia habla como Herrera, nunca como invitada. Etiqueta de IA.
+Formato: unos 25 s, 9:16. Naturalidad de UGC (celular en mano, algo a medio hacer) con clips reales de la cabina al medio. Amelia habla como Herrera, nunca como invitada. Etiqueta de IA.
 
-| Imagen | Amelia dice (voz de Pía) |
+**Guion vigente (28-dic): APROBADO por el dueño.** Reemplaza al anterior, que se descartó porque el gancho («mira lo que tus invitados se pueden llevar en la mano») no le hacía sentido. Texto en pantalla al inicio: «Tu señal: Fotocabina en tu evento».
+
+| Imagen | Se escucha (voz de Pía) |
 |---|---|
-| Se arregla el pelo, ve la cámara y levanta la tira | «¿Vas a hacer un evento? Mira lo que tus invitados se pueden llevar en la mano.» |
-| La tira cerca de la cámara | «Es la Fotocabina, uno de nuestros servicios más elegidos.» |
-| Clips reales de la cabina inflable (sin mezclar tótem solo) | «Entran en grupo, se ponen cotillón y salen muertos de la risa. Y cada uno que participa se lleva su tira impresa.» |
-| Amelia, otro encuadre | «¿Y el espacio? Va con cabina inflable, y si no cabe, instalamos solo el tótem.» |
-| Se acerca y corta | «Matrimonios, cumpleaños, empresas… Escríbenos por WhatsApp.» |
+| Clip real: grupo en la cabina, con flash | «¡Esta es tu señal para poner una Fotocabina en tu evento!» |
+| Amelia a cámara | «Es de nuestros servicios más elegidos, y se entiende al tiro por qué.» |
+| Clips reales con cotillón | «Entran en grupo, se disfrazan, posan… ¡y se largan a reír!» |
+| Amelia muestra la tira angosta | «Y en minutos, cada uno que participa tiene su tira impresa, con el diseño de tu evento.» |
+| Clip real de la cabina | «Va con cabina inflable y, si el espacio no da, instalamos solo el tótem.» |
+| Amelia cierra | «Matrimonios, cumpleaños, empresas… ¡Escríbenos por WhatsApp!» |
 
-Producción: foto de Amelia con la tira (aprobar) → voz → dos clips de 10 s en Seedance → labios (Sync) → montaje con clips reales y subtítulos de 2–3 palabras.
-Tira: `tira-a-blanca.png`, fotos reales (`armar_tira.py`). Solo digital; el primer plano se monta en edición.
+Voz completa: `voz-pia-guion-toma1.mp3` y `toma2.mp3` (el dueño elige).
