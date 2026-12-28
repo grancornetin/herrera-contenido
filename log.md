@@ -132,3 +132,4 @@ Fuente: el dueño, en el chat (10-dic).
 - Borrador de tira 5 × 15 cm en blanco y negro con 3 fotos reales de la cabina, **por aprobar**. Sin créditos gastados; nada generado.
 - 28-dic: el dueño aprobó la tira blanca; se usa solo digital (no se imprime).
 - 28-dic: generadas 2 fotos de Amelia con la tira (Nano Banana Pro, unos 4 créditos). Foto A con la tira original pegada encima (`amelia-foto-a-final.jpg`), por elegir. Clip de prueba en Muse aún no generado.
+- 28-dic: el dueño prefiere la foto A y pidió la tira a tamaño real (5 × 15 cm). Corregida en `amelia-foto-a-final.jpg` (`pegar_tira_v3.py`); basta con que el logo se vea. Regla para lo que sigue: la tira debe ser más corta que la cara.
