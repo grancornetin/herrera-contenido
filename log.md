@@ -131,3 +131,4 @@ Fuente: el dueño, en el chat (10-dic).
 - El dueño aprobó la mezcla (naturalidad UGC + clips reales) y el guion (`piezas/semana-04/borradores/fotocabina-ugc/guion.md`).
 - Borrador de tira 5 × 15 cm en blanco y negro con 3 fotos reales de la cabina, **por aprobar**. Sin créditos gastados; nada generado.
 - 28-dic: el dueño aprobó la tira blanca; se usa solo digital (no se imprime).
+- 28-dic: generadas 2 fotos de Amelia con la tira (Nano Banana Pro, unos 4 créditos). Foto A con la tira original pegada encima (`amelia-foto-a-final.jpg`), por elegir. Clip de prueba en Muse aún no generado.
