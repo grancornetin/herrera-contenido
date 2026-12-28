@@ -15,4 +15,4 @@ Formato: unos 25 s, 9:16. Naturalidad de UGC (celular en mano, algo a medio hace
 | Clip real de la cabina | «Va con cabina inflable y, si el espacio no da, instalamos solo el tótem.» |
 | Amelia cierra | «Matrimonios, cumpleaños, empresas… ¡Escríbenos por WhatsApp!» |
 
-Voz completa: `voz-pia-guion-toma1.mp3` y `toma2.mp3` (el dueño elige).
+Voz completa ELEGIDA por el dueño (28-dic): `voz-pia-final.mp3` (arranque A + frase de la risa, opción 1).
