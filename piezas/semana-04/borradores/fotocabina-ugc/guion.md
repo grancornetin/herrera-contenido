@@ -1,6 +1,6 @@
 # Fotocabina · UGC con Amelia (mezcla) · 28-dic-2026
 
-Estado: estructura y guion APROBADOS por el dueño (28-dic). Tira: borrador por aprobar. Nada generado en Higgsfield ni ElevenLabs.
+Estado: estructura y guion APROBADOS por el dueño (28-dic). Tira BLANCA APROBADA (28-dic); se usa solo digital, sin imprimir. Nada generado en Higgsfield ni ElevenLabs.
 
 Formato: unos 30 s, 9:16. Naturalidad de UGC (celular en mano, algo a medio hacer) con clips reales de la cabina al medio. Amelia habla como Herrera, nunca como invitada. Etiqueta de IA.
 
@@ -13,4 +13,4 @@ Formato: unos 30 s, 9:16. Naturalidad de UGC (celular en mano, algo a medio hace
 | Se acerca y corta | «Matrimonios, cumpleaños, empresas… Escríbenos por WhatsApp.» |
 
 Producción: foto de Amelia con la tira (aprobar) → voz → dos clips de 10 s en Seedance → labios (Sync) → montaje con clips reales y subtítulos de 2–3 palabras.
-Tira: 5 × 15 cm, fotos reales (`armar_tira.py`). Ideal: imprimirla y grabar 3 s en la mano.
+Tira: `tira-a-blanca.png`, fotos reales (`armar_tira.py`). Solo digital; el primer plano se monta en edición.

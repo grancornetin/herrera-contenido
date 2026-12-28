@@ -130,3 +130,4 @@ Fuente: el dueño, en el chat (10-dic).
 ## [2026-12-28] cambio | Fotocabina UGC con Amelia: guion aprobado y borrador de tira
 - El dueño aprobó la mezcla (naturalidad UGC + clips reales) y el guion (`piezas/semana-04/borradores/fotocabina-ugc/guion.md`).
 - Borrador de tira 5 × 15 cm en blanco y negro con 3 fotos reales de la cabina, **por aprobar**. Sin créditos gastados; nada generado.
+- 28-dic: el dueño aprobó la tira blanca; se usa solo digital (no se imprime).
