@@ -160,3 +160,4 @@ Fuente: el dueño, en el chat («prográmalo para el lunes. A las 20:30»).
 - 2026-12-21: carrusel «Reserva tu fecha 2027» programado lun 21 20:30 (Metricool); story de Navidad del jue 24 hecha, espera aprobación.
 - 2026-12-28: estructura del reel del cumple de 65 con Plataforma 360 (espera clips y permiso).
 - 2026-12-28: story de fin de año v1 (M17, M30 y 6 clips de 2026 enviados por el dueño; M18 fuera por niños reconocibles). Clips en carpeta compartida clips-2026, no en el repo público.
+- 2026-12-29: reel «Lo mejor de nuestro 2026» v1 para el jue 31 20:30; espera aprobación junto con la story.
