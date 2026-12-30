@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pone título, subtítulos animados y música sobre base-sin-textos.mp4.
+"""Pone subtítulos animados y música sobre base-sin-textos.mp4.
 Uso: python3 textos.py palabras.json salida.mp4
 palabras.json: [{"text": "Esta", "start": 0.1, "end": 0.3}, ...]"""
 import json, math, os, subprocess, sys
@@ -81,30 +81,6 @@ def subtitulo(grupo, activa):
     return con_sombra(capa)
 
 
-def espaciado(d, texto, f, cx, cy, sep, color):
-    anchos = [f.getlength(c) for c in texto]
-    x = cx - (sum(anchos) + sep * (len(texto) - 1)) / 2
-    for c, a in zip(texto, anchos):
-        d.text((x, cy), c, font=f, fill=color, anchor="lm")
-        x += a + sep
-    return sum(anchos) + sep * (len(texto) - 1)
-
-
-def titulo():
-    capa = Image.new("RGBA", (W, 520), (0, 0, 0, 0))
-    d = ImageDraw.Draw(capa)
-    d.rounded_rectangle([90, 40, 990, 430], 44, fill=ESPRESSO + (225,))
-    d.rounded_rectangle([108, 58, 972, 412], 30, outline=CHAMPAGNE, width=2)
-    ancho = espaciado(d, "TU SEÑAL", letra(600, 38), 540, 118, 14, CHAMPAGNE)
-    for lado in (-1, 1):
-        x = 540 + lado * (ancho / 2 + 34)
-        d.line([x, 118, x + lado * 90, 118], fill=CHAMPAGNE, width=3)
-    f = letra(800, 104)
-    d.text((540, 228), "Fotocabina", font=f, fill=MARFIL, anchor="mm")
-    d.text((540, 340), "en tu evento", font=letra(600, 68), fill=CHAMPAGNE, anchor="mm")
-    return con_sombra(capa, 0.4)
-
-
 def poner(cuadro, capa, cx, cy, escala, alfa):
     if escala != 1:
         capa = capa.resize((max(1, int(capa.width * escala)), max(1, int(capa.height * escala))), Image.LANCZOS)
@@ -114,8 +90,6 @@ def poner(cuadro, capa, cx, cy, escala, alfa):
     cuadro.alpha_composite(capa, (int(cx - capa.width / 2), int(cy - capa.height / 2)))
 
 
-TIT = titulo()
-fin_titulo = next((p["end"] for p in palabras if p["text"].lower().startswith("evento")), 3.0) + 0.15
 cache = {}
 overlay = subprocess.Popen(
     ["ffmpeg", "-v", "error", "-y", "-i", BASE, "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}",
@@ -132,9 +106,6 @@ overlay = subprocess.Popen(
 for n in range(int(DUR * FPS) + 1):
     t = n / FPS
     cuadro = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    if t < fin_titulo:
-        e = rebote(t / 0.35 + 0.35)
-        poner(cuadro, TIT, W / 2, 500, 0.82 + 0.18 * e, min(1, (fin_titulo - t) / 0.2))
     for gi, grupo in enumerate(grupos):
         ini = grupo[0]["start"]
         fin = grupo[-1]["end"] + 0.25
