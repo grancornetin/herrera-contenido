@@ -13,6 +13,6 @@ Formato: unos 25 s, 9:16. Naturalidad de UGC (celular en mano, algo a medio hace
 | Clips reales con cotillón | «Entran en grupo, se disfrazan, posan… ¡y se largan a reír!» |
 | Amelia muestra la tira angosta | «Y en minutos, cada uno que participa tiene su tira impresa, con el diseño de tu evento.» |
 | Clip real de la cabina | «Va con cabina inflable y, si el espacio no da, instalamos solo el tótem.» |
-| Amelia cierra | «Matrimonios, cumpleaños, empresas… ¡Escríbenos por WhatsApp!» |
+| Amelia cierra | «Matrimonios, cumpleaños, empresas. Escríbenos por WhatsApp y cotiza para tu evento.» |
 
 Voz completa ELEGIDA por el dueño (28-dic): `voz-pia-final.mp3` (arranque A + frase de la risa, opción 1).
