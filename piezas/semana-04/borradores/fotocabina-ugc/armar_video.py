@@ -9,7 +9,7 @@ FUENTES = os.path.join(RAIZ, "medios/marca/fuentes")
 VOZ = os.path.join(AQUI, "voz-pia-final.mp3")
 MUSICA = os.path.join(RAIZ, "herramientas/anuncios/musica-disco-funk.mp3")
 BASE = os.path.join(AQUI, "base-sin-textos.mp4")  # voz sola, sirve para sincronizar los textos
-SALIDA = os.path.join(AQUI, "reel-fotocabina-ugc-v2.mp4")
+SALIDA = os.path.join(AQUI, "reel-fotocabina-ugc-v3.mp4")
 TMP = tempfile.mkdtemp()
 RITMO = 1.1  # las frases fuera de cámara van más rápidas, para que tengan ritmo
 ENCUADRE = "scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,fps=30,setsar=1"
@@ -61,16 +61,14 @@ def amelia(nombre, archivo, desde, hasta):
     return out
 
 
-a1 = voz(0.0, 3.1, "l1")
 a3 = voz(6.55, 10.65, "l3")
 a5 = voz(15.2, 19.0, "l5")
 PARTES = [
-    real("p1", [("m10", 5.6, 1.4), ("m19", 0.3, 1.0), ("m39", 3.5, 0.8)], a1),
-    amelia("p2", "amelia-elegidos.mp4", 0.22, 3.95),
+    amelia("p1", "amelia-apertura-v3.mp4", 0.10, 7.30),  # abre ella, sin tira
     real("p3", [("m39", 0.5, 1.2), ("m19", 2.5, 1.0), ("m12", 0.2, 0.9), ("m39", 6.0, 1.0)], a3),
-    amelia("p4", "prueba-labios-tira.mp4", 0.26, 5.35),
+    amelia("p4", "prueba-labios-tira.mp4", 0.26, 5.35),  # aquí aparece la tira
     real("p5", [("m15", 13.6, 1.5), ("m16", 6.6, 2.0)], a5),
-    amelia("p6", "amelia-cierre-cotiza.mp4", 0.0, 6.7),
+    amelia("p6", "amelia-cierre-v3.mp4", 0.25, 6.20),
 ]
 
 entradas, pares = [], ""
