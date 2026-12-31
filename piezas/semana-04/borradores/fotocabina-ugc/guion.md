@@ -4,11 +4,11 @@ Estado: estructura APROBADA por el dueño (28-dic); guion nuevo más abajo. Tira
 
 Formato: unos 25 s, 9:16. Naturalidad de UGC (celular en mano, algo a medio hacer) con clips reales de la cabina al medio. Amelia habla como Herrera, nunca como invitada. Etiqueta de IA.
 
-**Guion vigente (28-dic): APROBADO por el dueño.** Reemplaza al anterior, que se descartó porque el gancho («mira lo que tus invitados se pueden llevar en la mano») no le hacía sentido. Texto en pantalla al inicio: «Tu señal: Fotocabina en tu evento».
+**Guion vigente (28-dic): APROBADO por el dueño.** Reemplaza al anterior, que se descartó porque el gancho («mira lo que tus invitados se pueden llevar en la mano») no le hacía sentido. Versión v3 (31-dic): sin cartel de título; Amelia abre a cámara sin la tira, que aparece recién al anunciarla.
 
 | Imagen | Se escucha (voz de Pía) |
 |---|---|
-| Clip real: grupo en la cabina, con flash | «¡Esta es tu señal para poner una Fotocabina en tu evento!» |
+| Amelia a cámara, sin tira | «Esta es tu señal para tener una fotocabina en tu evento.» |
 | Amelia a cámara | «Es de nuestros servicios más elegidos, y se entiende al tiro por qué.» |
 | Clips reales con cotillón | «Entran en grupo, se disfrazan, posan… ¡y se largan a reír!» |
 | Amelia muestra la tira angosta | «Y en minutos, cada uno que participa tiene su tira impresa, con el diseño de tu evento.» |
