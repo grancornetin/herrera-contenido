@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Pone subtítulos animados y música sobre base-sin-textos.mp4.
+"""Pone subtítulos y música sobre base-sin-textos.mp4.
 Uso: python3 textos.py palabras.json salida.mp4
 palabras.json: [{"text": "Esta", "start": 0.1, "end": 0.3}, ...]"""
-import json, math, os, subprocess, sys
+import json, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -35,55 +35,31 @@ for i, p in enumerate(palabras):
         g = []
 
 
-def rebote(x):
-    """0..1 con un pequeño sobrepaso, para que la entrada 'salte'."""
-    x = min(max(x, 0.0), 1.0)
-    return 1 + 2.7 * (x - 1) ** 3 + 1.7 * (x - 1) ** 2
-
-
-def con_sombra(capa, fuerza=0.55):
-    a = capa.getchannel("A").point(lambda v: int(v * fuerza))
+def sombra(capa, fuerza, desf, radio):
+    a = capa.getchannel("A").point(lambda v: min(255, int(v * fuerza)))
     s = Image.new("RGBA", capa.size, (0, 0, 0, 0))
-    s.paste((0, 0, 0, 255), (0, 8), a)
-    s = s.filter(ImageFilter.GaussianBlur(12))
-    s.alpha_composite(capa)
-    return s
+    s.paste((0, 0, 0, 255), (0, desf), a)
+    return s.filter(ImageFilter.GaussianBlur(radio))
 
 
 def subtitulo(grupo, activa):
-    f = letra(800, 60)
-    textos = [p["text"].upper().strip(",.…") for p in grupo]
-    esp, pad = 22, 22
-    anchos = [f.getlength(x) for x in textos]
-    lineas, lin, ancho = [], [], 0
-    for i, a in enumerate(anchos):
-        if lin and ancho + a + esp + 2 * pad > 900:
-            lineas.append(lin)
-            lin, ancho = [], 0
-        lin.append(i)
-        ancho += a + esp + pad
-    lineas.append(lin)
-    capa = Image.new("RGBA", (960, 130 * len(lineas) + 80), (0, 0, 0, 0))
+    """Estilo «Limpio» (elegido el 1-ene): una línea corta, sin caja; la palabra que suena en champagne."""
+    f = letra(600, 50)
+    textos = [p["text"].strip(",.…") for p in grupo]
+    linea = " ".join(textos)
+    capa = Image.new("RGBA", (int(f.getlength(linea)) + 80, 140), (0, 0, 0, 0))
     d = ImageDraw.Draw(capa)
-    y = 40
-    for lin in lineas:
-        total = sum(anchos[i] for i in lin) + (esp + pad) * (len(lin) - 1)
-        x = (960 - total) / 2
-        for i in lin:
-            if i == activa:
-                d.rounded_rectangle([x - pad, y - 4, x + anchos[i] + pad, y + 100], 26, fill=CHAMPAGNE)
-                d.text((x, y + 48), textos[i], font=f, fill=ESPRESSO, anchor="lm")
-            else:
-                d.text((x, y + 48), textos[i], font=f, fill=MARFIL, anchor="lm",
-                       stroke_width=3, stroke_fill=ESPRESSO)
-            x += anchos[i] + esp + pad
-        y += 130
-    return con_sombra(capa)
+    for i, t in enumerate(textos):
+        x = 40 + f.getlength("".join(q + " " for q in textos[:i]))
+        d.text((x, 70), t, font=f, fill=CHAMPAGNE if i == activa else (255, 255, 255), anchor="lm")
+    # halo cerrado + sombra suave, para que el champagne se lea también sobre fondos claros
+    final = sombra(capa, 1.1, 2, 3)
+    final.alpha_composite(sombra(capa, 0.8, 4, 10))
+    final.alpha_composite(capa)
+    return final
 
 
-def poner(cuadro, capa, cx, cy, escala, alfa):
-    if escala != 1:
-        capa = capa.resize((max(1, int(capa.width * escala)), max(1, int(capa.height * escala))), Image.LANCZOS)
+def poner(cuadro, capa, cx, cy, alfa):
     if alfa < 1:
         capa = capa.copy()
         capa.putalpha(capa.getchannel("A").point(lambda v: int(v * max(alfa, 0))))
@@ -115,7 +91,7 @@ for n in range(int(DUR * FPS) + 1):
             activa = max((i for i, p in enumerate(grupo) if p["start"] <= t), default=0)
             if (gi, activa) not in cache:
                 cache[(gi, activa)] = subtitulo(grupo, activa)
-            poner(cuadro, cache[(gi, activa)], 480, 1430, 0.8 + 0.2 * rebote((t - ini) / 0.18), 1)
+            poner(cuadro, cache[(gi, activa)], 540, 1470, min(1.0, 0.35 + (t - ini) / 0.12))
     overlay.stdin.write(cuadro.tobytes())
 overlay.stdin.close()
 if overlay.wait():
