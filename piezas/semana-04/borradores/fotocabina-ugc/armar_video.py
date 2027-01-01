@@ -36,13 +36,14 @@ def voz(desde, hasta, nombre):
 
 
 def real(nombre, tomas, audio):
-    """tomas: [(prefijo, inicio, peso)] ; la voz manda la duración."""
+    """tomas: [(prefijo, inicio, peso, velocidad opcional)] ; la voz manda la duración."""
     total = dur(audio)
     peso = sum(t[2] for t in tomas)
     args, filtros = [], ""
-    for i, (pref, ini, p) in enumerate(tomas):
-        args += ["-ss", str(ini), "-t", f"{total * p / peso:.3f}", "-i", clip(pref)]
-        filtros += f"[{i}:v]{ENCUADRE},setpts=PTS-STARTPTS[v{i}];"
+    for i, (pref, ini, p, *vel) in enumerate(tomas):
+        vel = vel[0] if vel else 1.0  # menos de 1 = cámara lenta
+        args += ["-ss", str(ini), "-t", f"{total * p / peso * vel:.3f}", "-i", clip(pref)]
+        filtros += f"[{i}:v]setpts=(PTS-STARTPTS)/{vel},{ENCUADRE}[v{i}];"
     n = len(tomas)
     filtros += "".join(f"[v{i}]" for i in range(n)) + f"concat=n={n}:v=1[v]"
     out = os.path.join(TMP, nombre + ".mp4")
@@ -67,7 +68,7 @@ PARTES = [
     amelia("p1", "amelia-apertura-v3.mp4", 0.10, 7.30),  # abre ella, sin tira
     real("p3", [("m39", 0.5, 1.2), ("m19", 2.5, 1.0), ("m12", 0.2, 0.9), ("m39", 6.0, 1.0)], a3),
     amelia("p4", "prueba-labios-tira.mp4", 0.26, 5.35),  # aquí aparece la tira
-    real("p5", [("m15", 13.6, 1.5), ("m16", 6.6, 2.0)], a5),
+    real("p5", [("m15", 13.6, 1.5), ("m14", 0.0, 2.0, 0.65)], a5),
     amelia("p6", "amelia-cierre-v3.mp4", 0.25, 6.20),
 ]
 
