@@ -154,3 +154,4 @@ Fuente: el dueño, en el chat (10-dic).
 - 2027-01-01: UGC Fotocabina v5 con subtítulos cinéticos y motion graphics en HyperFrames (`motion.py`, salida `reel-fotocabina-ugc-v5-motion.mp4`), estilo «Limpio» pedido por el dueño. Pendiente de su revisión.
 - 2027-01-01: UGC Fotocabina: el dueño no quiere gráficos grandes (ni flash, visor o etiquetas), solo subtítulos vivos y el botón final de WhatsApp. Tres propuestas: `reel-fotocabina-ugc-v6-A/B/C.mp4` (rebote, marcador, ola de letras). Pendiente de elección.
 - 2027-01-01: UGC Fotocabina v7: el dueño prefirió los subtítulos de la v5 (los de la v6 se movían muy rápido); sin esquinas de visor y con el clip M14 (solo tótem) en «instalamos solo el tótem». Salida `reel-fotocabina-ugc-v7.mp4`, pendiente de aprobación.
+- 2027-01-01: Anuncio UGC Fotocabina APROBADO por el dueño (v7). Copia final: `piezas/semana-04/aprobadas/anuncio-fotocabina-ugc.mp4`. No publicado ni subido a `herrera-piezas`.
